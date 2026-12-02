@@ -477,8 +477,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;bac
 .mr2 .crys.on .cglow{opacity:.45}.mr2 .crys.on .cbody{fill:#7dffb2}
 /* runes */
 .rn{position:relative;width:min(100%,360px);aspect-ratio:1;margin:10px auto}
-.rc{position:absolute;inset:30%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(#1e1830,#07050c);box-shadow:inset 0 0 0 1px #d8b46a44,0 0 40px #000}
-.rc b{font-size:13px;color:var(--gold2)}.rc span{font-size:15px;font-weight:800}
+.rcn{position:absolute;inset:30%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(#1e1830,#07050c);box-shadow:inset 0 0 0 1px #d8b46a44,0 0 40px #000}
+.rcn b{font-size:13px;color:var(--gold2)}.rcn span{font-size:15px;font-weight:800}
 .cand{display:flex;gap:6px}.cand i{width:8px;height:18px;border-radius:3px;background:linear-gradient(#ffe08a,#c98a2a);box-shadow:0 -6px 10px #ffb02088;position:relative}
 .cand i::before{content:"";position:absolute;left:1px;top:-8px;width:6px;height:8px;border-radius:50% 50% 40% 40%;background:#ffd34d}
 .cand i.off{background:#4a4038;box-shadow:none}.cand i.off::before{display:none}
@@ -1518,7 +1518,7 @@ mirrors:{setup(d){const n=[5,6,7][d];let P;while(!(P=genMirror(n,d)));Object.ass
  hint(){const k=Object.keys(this.mir).find(k=>this.m[k]!==this.mir[k]);if(k==null)return false;this.turn(+k);return true},
  check(){return Object.keys(this.mir).filter(k=>this.m[k]!==this.mir[k]).map(k=>document.querySelector(`[data-m="${k}"]`))}},
 runes:{setup(d){const k=[4,5,6][d];Object.assign(this,{k,goal:[5,7,9][d],sp:[620,540,460][d],seq:[ri(k)],pos:0,lives:3,busy:true});clearTimeout(this.tm);
-  stage.innerHTML=`<div class="rn" id="rn"><div class="rc"><div class="cand" id="cand"></div><b id="rround"></b><span id="rstat"></span></div>${range(k).map(i=>`<button class="rs" data-r="${i}" style="--a:${i*360/k}deg;--h:${RH[i]}"><svg viewBox="0 0 40 40">${RUNE[i]}</svg></button>`).join('')}</div>`;
+  stage.innerHTML=`<div class="rn" id="rn"><div class="rcn"><div class="cand" id="cand"></div><b id="rround"></b><span id="rstat"></span></div>${range(k).map(i=>`<button class="rs" data-r="${i}" style="--a:${i*360/k}deg;--h:${RH[i]}"><svg viewBox="0 0 40 40">${RUNE[i]}</svg></button>`).join('')}</div>`;
   tools.innerHTML='';$('rn').onclick=e=>{const b=e.target.closest('[data-r]');if(b)this.press(+b.dataset.r)};this.upd();this.tm=setTimeout(()=>this.play(),700)},
  upd(){$('rround').textContent=u('round',ar(this.seq.length),ar(this.goal));$('cand').innerHTML=range(3).map(i=>`<i class="${i<this.lives?'':'off'}"></i>`).join('')},
  play(){this.busy=true;this.pos=0;$('rstat').textContent=u('watch');const sp=this.sp;this.seq.forEach((r,i)=>setTimeout(()=>{if(!solved&&cur==='runes')this.flash(r)},400+i*sp));
