@@ -477,8 +477,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;bac
 .mr2 .crys.on .cglow{opacity:.45}.mr2 .crys.on .cbody{fill:#7dffb2}
 /* runes */
 .rn{position:relative;width:min(100%,360px);aspect-ratio:1;margin:10px auto}
-.rcn{position:absolute;inset:30%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(#1e1830,#07050c);box-shadow:inset 0 0 0 1px #d8b46a44,0 0 40px #000}
-.rcn b{font-size:13px;color:var(--gold2)}.rcn span{font-size:15px;font-weight:800}
+.rc{position:absolute;inset:30%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(#1e1830,#07050c);box-shadow:inset 0 0 0 1px #d8b46a44,0 0 40px #000}
+.rc b{font-size:13px;color:var(--gold2)}.rc span{font-size:15px;font-weight:800}
 .cand{display:flex;gap:6px}.cand i{width:8px;height:18px;border-radius:3px;background:linear-gradient(#ffe08a,#c98a2a);box-shadow:0 -6px 10px #ffb02088;position:relative}
 .cand i::before{content:"";position:absolute;left:1px;top:-8px;width:6px;height:8px;border-radius:50% 50% 40% 40%;background:#ffd34d}
 .cand i.off{background:#4a4038;box-shadow:none}.cand i.off::before{display:none}
@@ -593,19 +593,6 @@ html:not([lang=ar]) .pp q::before{content:"“"}html:not([lang=ar]) .pp q::after
 .bread{text-align:start;padding:6px 4px 12px}.bread h3{text-align:center;margin-bottom:8px}.bread p{color:#ece0c4;line-height:1.85;font-size:16px;margin:0 0 10px}
 .bvbig{width:110px;height:130px;margin:0 auto 6px;filter:drop-shadow(0 0 20px #8a1a2a)}
 
-.npanel{width:min(360px,100%);padding:24px 20px;border-radius:28px;text-align:center;background:radial-gradient(100% 60% at 50% 0%,#d8b46a22,transparent 70%),linear-gradient(170deg,#1e1828,#0a080e);box-shadow:inset 0 0 0 1px #d8b46a66,0 20px 60px #000c;animation:popin .45s cubic-bezier(.3,1.6,.5,1)}
-.nlogo{width:84px;height:84px;filter:drop-shadow(0 0 16px #d8b46a66)}.npanel h2{margin:6px 0 14px;color:var(--gold2);font-size:26px}
-#nin{width:100%;min-height:52px;padding:0 16px;border-radius:16px;border:0;font:inherit;font-size:19px;font-weight:700;text-align:center;color:#2a1a08;background:#e9dcbf;box-shadow:inset 0 -3px 0 #c9b48a}
-#nin:focus{outline:3px solid var(--gold);outline-offset:2px}.npanel p{color:#d8c8a8;font-size:13px;line-height:1.6;margin:10px 0 14px}.npanel .btn{width:100%}
-.nlang{display:flex;gap:6px;justify-content:center;margin-top:10px}.nlang button{padding:6px 10px;border-radius:99px;font-size:13px;color:#d8c8a8;box-shadow:inset 0 0 0 1px #d8b46a33}.nlang button.on{color:#1a1004;background:var(--gold)}
-
-/* fixed (given) Sun & Moon cells: flat, dimmer, with a lock */
-.tc.g .fc{filter:saturate(.55) brightness(.7);box-shadow:inset 0 0 0 2px #00000066,inset 0 3px 6px #0006!important}
-.tc.g .fl{transition:none}
-.tc.g{cursor:not-allowed}
-.tc.g::after{top:6%;right:6%;width:22%;height:22%;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='5' y='10.5' width='14' height='10' rx='2.5' fill='%23fff'/%3E%3Cpath d='M8 10.5V8a4 4 0 0 1 8 0v2.5' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat;box-shadow:none;opacity:.85;filter:drop-shadow(0 1px 0 #0006)}
-.tc.g:active{transform:none}
-.tc.nope{animation:shake .3s}
 </style>
 </head>
 <body data-g="map">
@@ -653,7 +640,6 @@ html:not([lang=ar]) .pp q::before{content:"“"}html:not([lang=ar]) .pp q::after
 <div id="story" class="ov" hidden><div class="spanel" id="spanel"><div id="sart"></div><p id="stext"></p><div class="sdots" id="sdots"></div><button class="btn solid" id="snext">كمّل</button></div></div>
 <div id="daily" class="ov" hidden><div class="dpanel"><small id="dlab"></small><h2 id="dtitle"></h2><p id="dmsg2"></p><div class="dgrid" id="dgrid"></div><button class="btn solid" id="dclaim"></button></div></div>
 <div id="toast" class="toast" hidden></div>
-<div id="namev" class="ov" hidden><div class="npanel"><svg viewBox="0 0 100 100" class="nlogo"><circle cx="50" cy="50" r="44" fill="#d8b46a" opacity=".12"/><path d="M50 12q-20 8-22 40l-4 34h52l-4-34Q70 20 50 12z" fill="#1e1730"/><ellipse cx="44" cy="50" rx="3" ry="2" fill="#ffd34d"/><ellipse cx="56" cy="50" rx="3" ry="2" fill="#ffd34d"/></svg><h2 id="nt"></h2><input id="nin" maxlength="24" autocomplete="nickname"><p id="nnote"></p><button class="btn solid" id="ngo"></button><button class="link" id="nskip"></button><div class="nlang"><button data-lang="ar">العربية</button><button data-lang="en">English</button><button data-lang="tr">Türkçe</button></div></div></div>
 <div id="book" class="ov" hidden><div class="bookin" id="bookin"></div></div>
 <div id="langov" class="ov langov" hidden><div class="lpanel"><h3 id="langt"></h3><button class="btn" data-lang="ar">العربية</button><button class="btn" data-lang="en">English</button><button class="btn" data-lang="tr">Türkçe</button></div></div>
 <div id="done" class="ov" hidden><div class="panel">
@@ -960,10 +946,6 @@ const LORE={ar:['الضباب يأكل الذكريات قبل الاسماء','
  tr:['SİS İSİMLERDEN ÖNCE ANILARI YER','EN PARLAK ÇIRAĞIM BENİ TERK ETTİ','YAPTIĞIM HER KİLİDİN ANAHTARI AKILDA','CASPİAN OĞLU İÇİN DENİZİNİ SATTI','AĞAÇLAR GÖZLERİN GÖREMEDİĞİNİ GÖRÜR','ASHGRAVE IŞIKTAN ÖLÜMDEN ÇOK KORKAR','KULENİN ALTINDA KİMSENİN AÇMADIĞI BİR KAPI VAR','ADINI UNUTAN SİSİN PARÇASI OLUR']};
 const ABC={ar:'ابتثجحخدذرزسشصضطظعغفقكلمنهوي',en:'ABCDEFGHIJKLMNOPQRSTUVWXYZ',tr:'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ'};
 Object.assign(UI,{
- nameT:{ar:'ما اسمك أيها الرحّالة؟',en:'What is your name, Wayfarer?',tr:'Adın ne, Gezgin?'},
- nameNote:{ar:'سيصل اسمك إلى صاحب اللعبة ليعرف من لعبها، ولا يُجمع أي شيءٍ آخر. يمكنك التخطّي.',en:'Your name will be shared with the game’s creator so they know who played. Nothing else is collected. You can skip.',tr:'Adın, kimin oynadığını bilmesi için oyunun yapımcısıyla paylaşılır. Başka hiçbir şey toplanmaz. Atlayabilirsin.'},
- namePh:{ar:'اسمك',en:'Your name',tr:'Adın'},nameGo:{ar:'ابدأ الرحلة',en:'Begin the journey',tr:'Yolculuğa başla'},nameSkip:{ar:'تخطَّ',en:'Skip',tr:'Atla'},
- hello:{ar:n=>'أهلًا بك يا '+n,en:n=>'Welcome, '+n,tr:n=>'Hoş geldin, '+n},
  playSignal:{ar:'شغّل الإشارة',en:'Play signal',tr:'Sinyali oynat'},morseTable:{ar:'جدول مورس',en:'Morse table',tr:'Mors tablosu'},
  wrongWord:{ar:'ليست هذه الكلمة. استمع مرةً أخرى.',en:'That’s not the word. Listen again.',tr:'Bu kelime değil. Tekrar dinle.'},
  nextLetter:{ar:x=>'الحرف التالي هو «'+x+'»',en:x=>'The next letter is “'+x+'”',tr:x=>'Sıradaki harf “'+x+'”'},
@@ -1279,7 +1261,7 @@ takuzu:{name:'شمس وقمر',en:'Takuzu · Binairo',short:'شموس وأقما
   stage.innerHTML=`<div class="tk" id="tk" style="--n:${n}">`+range(n*n).map(i=>`<button class="tc" data-i="${i}" aria-label="cell"><span class="fl"><i class="fc f0">${SUN}</i><i class="fc f1">${MOON}</i></span></button>`).join('')+'</div>';
   tools.innerHTML='<button class="btn" id="tclr">'+u('clearAll')+'</button>';
   $('tclr').onclick=()=>{this.st=this.P.g.slice();this.draw()};
-  $('tk').onclick=e=>{const t=e.target.closest('[data-i]');if(!t||solved)return;const i=+t.dataset.i;if(this.P.g[i]>=0){t.classList.remove('nope');void t.offsetWidth;t.classList.add('nope');tone(180,.06,'sine',.04);return}this.st[i]=this.st[i]===-1?0:this.st[i]===0?1:-1;buzz(5);tone(this.st[i]===0?520:this.st[i]===1?660:400,.04,'triangle');this.draw()};
+  $('tk').onclick=e=>{const t=e.target.closest('[data-i]');if(!t||solved)return;const i=+t.dataset.i;if(this.P.g[i]>=0)return;this.st[i]=this.st[i]===-1?0:this.st[i]===0?1:-1;buzz(5);tone(this.st[i]===0?520:this.st[i]===1?660:400,.04,'triangle');this.draw()};
   this.draw()},
  draw(){const{n,g}=this.P,a=this.st,bad=new Set();
   for(const isR of[true,false])for(let l=0;l<n;l++){const id=k=>isR?l*n+k:k*n+l;
@@ -1526,7 +1508,7 @@ mirrors:{setup(d){const n=[5,6,7][d];let P;while(!(P=genMirror(n,d)));Object.ass
  hint(){const k=Object.keys(this.mir).find(k=>this.m[k]!==this.mir[k]);if(k==null)return false;this.turn(+k);return true},
  check(){return Object.keys(this.mir).filter(k=>this.m[k]!==this.mir[k]).map(k=>document.querySelector(`[data-m="${k}"]`))}},
 runes:{setup(d){const k=[4,5,6][d];Object.assign(this,{k,goal:[5,7,9][d],sp:[620,540,460][d],seq:[ri(k)],pos:0,lives:3,busy:true});clearTimeout(this.tm);
-  stage.innerHTML=`<div class="rn" id="rn"><div class="rcn"><div class="cand" id="cand"></div><b id="rround"></b><span id="rstat"></span></div>${range(k).map(i=>`<button class="rs" data-r="${i}" style="--a:${i*360/k}deg;--h:${RH[i]}"><svg viewBox="0 0 40 40">${RUNE[i]}</svg></button>`).join('')}</div>`;
+  stage.innerHTML=`<div class="rn" id="rn"><div class="rc"><div class="cand" id="cand"></div><b id="rround"></b><span id="rstat"></span></div>${range(k).map(i=>`<button class="rs" data-r="${i}" style="--a:${i*360/k}deg;--h:${RH[i]}"><svg viewBox="0 0 40 40">${RUNE[i]}</svg></button>`).join('')}</div>`;
   tools.innerHTML='';$('rn').onclick=e=>{const b=e.target.closest('[data-r]');if(b)this.press(+b.dataset.r)};this.upd();this.tm=setTimeout(()=>this.play(),700)},
  upd(){$('rround').textContent=u('round',ar(this.seq.length),ar(this.goal));$('cand').innerHTML=range(3).map(i=>`<i class="${i<this.lives?'':'off'}"></i>`).join('')},
  play(){this.busy=true;this.pos=0;$('rstat').textContent=u('watch');const sp=this.sp;this.seq.forEach((r,i)=>setTimeout(()=>{if(!solved&&cur==='runes')this.flash(r)},400+i*sp));
@@ -1944,18 +1926,8 @@ document.querySelectorAll('#seg button').forEach((b,i)=>b.textContent=DN[i]);doc
 $('coinp').insertAdjacentHTML('afterbegin',COIN);$('starp').insertAdjacentHTML('afterbegin',STAR);
 toMap();
 const after=()=>{if(!daily())maybeArrive()};
-const startFlow=()=>{if(!S.p.intro)tellStory(INTRO.map((x,i)=>({x:t(x),a:[0,1,2,3][i],g:i===3?1:null})),()=>{S.p.intro=true;save();after()});else after()};
-function sendName(n){const go=()=>{try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'player/'+n,title:n+' ('+LANG+')',event:true});return true}}catch(_){}return false};
-  if(!go()){let k=0;const iv=setInterval(()=>{if(go()||++k>40)clearInterval(iv)},500)}}
-if(!S.nameAsked){$('nt').textContent=u('nameT');$('nin').placeholder=u('namePh');$('nnote').textContent=u('nameNote');$('ngo').textContent=u('nameGo');$('nskip').textContent=u('nameSkip');
-  document.querySelectorAll('#namev [data-lang]').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{S.lang=b.dataset.lang;save();location.reload()}});
-  $('namev').hidden=false;setTimeout(()=>$('nin').focus(),300);
-  const done=n=>{S.nameAsked=true;if(n){S.name=n;sendName(n)}save();$('namev').hidden=true;if(n)toast(u('hello',n));startFlow()};
-  $('ngo').onclick=()=>{const n=$('nin').value.trim().replace(/\s+/g,' ').slice(0,24);if(!n){$('nin').focus();return}done(n)};
-  $('nin').onkeydown=e=>{if(e.key==='Enter')$('ngo').click()};$('nskip').onclick=()=>done('')}
-else startFlow();
+if(!S.p.intro)tellStory(INTRO.map((x,i)=>({x:t(x),a:[0,1,2,3][i],g:i===3?1:null})),()=>{S.p.intro=true;save();after()});else after();
 
 }</script>
-<script data-goatcounter="https://mistboud.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
