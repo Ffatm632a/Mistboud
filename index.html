@@ -477,8 +477,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;bac
 .mr2 .crys.on .cglow{opacity:.45}.mr2 .crys.on .cbody{fill:#7dffb2}
 /* runes */
 .rn{position:relative;width:min(100%,360px);aspect-ratio:1;margin:10px auto}
-.rc{position:absolute;inset:30%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(#1e1830,#07050c);box-shadow:inset 0 0 0 1px #d8b46a44,0 0 40px #000}
-.rc b{font-size:13px;color:var(--gold2)}.rc span{font-size:15px;font-weight:800}
+.rcn{position:absolute;inset:30%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:radial-gradient(#1e1830,#07050c);box-shadow:inset 0 0 0 1px #d8b46a44,0 0 40px #000}
+.rcn b{font-size:13px;color:var(--gold2)}.rcn span{font-size:15px;font-weight:800}
 .cand{display:flex;gap:6px}.cand i{width:8px;height:18px;border-radius:3px;background:linear-gradient(#ffe08a,#c98a2a);box-shadow:0 -6px 10px #ffb02088;position:relative}
 .cand i::before{content:"";position:absolute;left:1px;top:-8px;width:6px;height:8px;border-radius:50% 50% 40% 40%;background:#ffd34d}
 .cand i.off{background:#4a4038;box-shadow:none}.cand i.off::before{display:none}
@@ -593,6 +593,98 @@ html:not([lang=ar]) .pp q::before{content:"“"}html:not([lang=ar]) .pp q::after
 .bread{text-align:start;padding:6px 4px 12px}.bread h3{text-align:center;margin-bottom:8px}.bread p{color:#ece0c4;line-height:1.85;font-size:16px;margin:0 0 10px}
 .bvbig{width:110px;height:130px;margin:0 auto 6px;filter:drop-shadow(0 0 20px #8a1a2a)}
 
+.npanel{width:min(360px,100%);padding:24px 20px;border-radius:28px;text-align:center;background:radial-gradient(100% 60% at 50% 0%,#d8b46a22,transparent 70%),linear-gradient(170deg,#1e1828,#0a080e);box-shadow:inset 0 0 0 1px #d8b46a66,0 20px 60px #000c;animation:popin .45s cubic-bezier(.3,1.6,.5,1)}
+.nlogo{width:84px;height:84px;filter:drop-shadow(0 0 16px #d8b46a66)}.npanel h2{margin:6px 0 14px;color:var(--gold2);font-size:26px}
+#nin{width:100%;min-height:52px;padding:0 16px;border-radius:16px;border:0;font:inherit;font-size:19px;font-weight:700;text-align:center;color:#2a1a08;background:#e9dcbf;box-shadow:inset 0 -3px 0 #c9b48a}
+#nin:focus{outline:3px solid var(--gold);outline-offset:2px}.npanel p{color:#d8c8a8;font-size:13px;line-height:1.6;margin:10px 0 14px}.npanel .btn{width:100%}
+.nlang{display:flex;gap:6px;justify-content:center;margin-top:10px}.nlang button{padding:6px 10px;border-radius:99px;font-size:13px;color:#d8c8a8;box-shadow:inset 0 0 0 1px #d8b46a33}.nlang button.on{color:#1a1004;background:var(--gold)}
+
+/* fixed (given) Sun & Moon cells: flat, dimmer, with a lock */
+.tc.g .fc{filter:saturate(.55) brightness(.7);box-shadow:inset 0 0 0 2px #00000066,inset 0 3px 6px #0006!important}
+.tc.g .fl{transition:none}
+.tc.g{cursor:not-allowed}
+.tc.g::after{top:6%;right:6%;width:22%;height:22%;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='5' y='10.5' width='14' height='10' rx='2.5' fill='%23fff'/%3E%3Cpath d='M8 10.5V8a4 4 0 0 1 8 0v2.5' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat;box-shadow:none;opacity:.85;filter:drop-shadow(0 1px 0 #0006)}
+.tc.g:active{transform:none}
+@keyframes urf{0%{transform:scale(.82)}60%{transform:scale(1.06)}100%{transform:none}}.tc.urf .fl{animation:urf .3s ease}.tc.nope{animation:shake .3s}
+.hintrow{display:flex;justify-content:center;margin:0 0 10px}
+.hintb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 8px 0 16px;border-radius:99px;font-weight:800;color:#1a1004;background:linear-gradient(#f3dca0,#c9a25a);box-shadow:inset 0 1px 0 #fff8,0 4px 0 #5a3c10,0 8px 20px #d8b46a33;transition:transform .08s}
+.hintb:active{transform:translateY(3px)}
+.hintb span{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:99px;background:#1a1004;color:var(--gold2)}.hintb span svg{width:16px;height:16px}
+.hintb.poor{filter:grayscale(.7) brightness(.8)}.hintb.nope{animation:shake .35s}
+.nb .nc.f{background:linear-gradient(#3fa86a,#1c6b3e);box-shadow:inset 0 2px 0 #ffffff60,inset 0 -3px 0 #0e3f22}
+.nb .nc.x::after{color:#7a6a50}
+.hs .rope line{stroke-linecap:round}
+.hs .rope .rs1{stroke:#00000055;stroke-width:.24;transform:translate(.02px,.05px)}
+.hs .rope .rs2{stroke:#5a3714;stroke-width:.21}
+.hs .rope .rs3{stroke:#e0b070;stroke-width:.14;stroke-dasharray:.08 .03}
+.hs .rope .rknot{fill:#f3dca0;stroke:#5a3714;stroke-width:.04}
+.hs .rope.ok .rs3{stroke:#ffe08a}.hs .rope.ok .rknot{fill:#ffe08a;filter:drop-shadow(0 0 .1px #ffd34d)}
+.hs .rope.bad .rs3{stroke:#ff8a8a}.hs .rope.bad .rknot{fill:#ff8a8a}
+.hs .rope.back{transition:opacity .18s;opacity:0}
+.hs .hi.tgt .sd{stroke:#ffe08a;stroke-width:.12}.hs .hi.tgt{filter:drop-shadow(0 0 .15px #ffd34d)}
+
+/* undo / redo */
+.urb{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:52px}
+.urb svg{width:22px;height:22px}
+[dir=rtl] .urb svg{transform:scaleX(-1)}
+.urb:disabled{opacity:.35;pointer-events:none}
+/* Vesper shop */
+.ph h2{flex:1;min-width:0}
+.vesb{flex:none;position:relative;width:58px;height:58px;padding:0;border-radius:18px;background:radial-gradient(circle at 50% 35%,#3a2460,#120a22);box-shadow:inset 0 0 0 1.5px #9d7bff88,0 4px 0 #000a,0 0 18px #7a4dff44;cursor:pointer;overflow:visible}
+.vesb svg.vp2{width:100%;height:100%;display:block;animation:bob 3s ease-in-out infinite}
+.vesb b{position:absolute;bottom:-6px;inset-inline-end:-6px;display:inline-flex;align-items:center;gap:2px;padding:1px 6px 1px 4px;border-radius:99px;background:#0d0818;box-shadow:inset 0 0 0 1px #9d7bff99;font-size:12px;color:#d9ccff}
+.vesb b svg{width:13px;height:13px}
+.vesb.glow{animation:vglow 1.6s ease-in-out infinite}
+@keyframes vglow{50%{box-shadow:inset 0 0 0 1.5px #c9b3ff,0 4px 0 #000a,0 0 30px #9d7bffaa}}
+.shopb{position:fixed;z-index:5;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-end:16px;width:58px;height:58px;padding:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#3a2460,#120a22);box-shadow:inset 0 0 0 1.5px #9d7bff99,0 4px 0 #000a,0 0 18px #7a4dff55;overflow:visible}
+.shopb .vp2{width:50px;height:50px;animation:bob 3s ease-in-out infinite}.shopb>span{display:none}.shopb[hidden]{display:none}
+.shopb i{position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-style:normal;display:inline-flex;align-items:center;gap:2px;padding:1px 6px 1px 4px;border-radius:99px;background:#0d0818;box-shadow:inset 0 0 0 1px #9d7bff99;font-size:12px;font-weight:800;color:#d9ccff}
+.shopb i svg{width:12px;height:12px}.tear svg{width:16px;height:16px}
+.vpanel{width:min(360px,100%);max-height:92vh;overflow:auto;padding:22px 20px 18px;border-radius:28px;text-align:center;color:#e8e0ff;background:radial-gradient(90% 50% at 50% 0%,#7a4dff33,transparent 70%),linear-gradient(170deg,#1c1230,#08050f);box-shadow:inset 0 0 0 1px #9d7bff66,0 8px 0 #000,0 30px 60px #000c;animation:pop .35s cubic-bezier(.2,1.4,.4,1)}
+.vpanel .vbig{width:120px;height:120px;margin:-6px auto 0;display:block;filter:drop-shadow(0 6px 10px #000a)}
+.vpanel h3{margin:2px 0 0;font-size:26px;color:#d9ccff}
+.vpanel .vt{margin:0 0 10px;font-size:13px;opacity:.65}
+.vpanel .vq{margin:0 0 14px;font-style:italic;color:#c9bce8;line-height:1.7}
+.vbal{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:#00000066;box-shadow:inset 0 0 0 1px #9d7bff55;font-weight:900;font-size:18px;margin-bottom:14px}
+.vbal svg{width:22px;height:22px}
+.vitem{text-align:start;padding:14px;border-radius:18px;background:#ffffff0a;box-shadow:inset 0 0 0 1px #9d7bff44;margin-bottom:12px}
+.vitem h4{margin:0 0 4px;font-size:17px;color:#fff}
+.vitem p{margin:0 0 10px;font-size:13.5px;opacity:.75;line-height:1.6}
+.vbuy{width:100%;min-height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:16px;color:#140b26;background:linear-gradient(#d9c8ff,#9273e6);box-shadow:inset 0 1px 0 #fff9,0 4px 0 #3a2470}
+.vbuy svg{width:18px;height:18px}
+.vbuy.sure{background:linear-gradient(#ffd0d8,#e06a86);box-shadow:inset 0 1px 0 #fff9,0 4px 0 #6a1a30}
+.vbuy:disabled{filter:grayscale(1) brightness(.6);box-shadow:none}
+.vnote{font-size:13px;opacity:.7;line-height:1.7;margin:0 0 6px}
+.vprices{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:6px 0 12px}
+.vprices span{display:inline-flex;align-items:center;gap:3px;padding:4px 10px;border-radius:99px;background:#00000055;font-size:12.5px}
+.vprices svg{width:13px;height:13px}
+.tear{display:inline-flex;align-items:center;gap:4px}
+.gain.tg{color:#d9ccff}.gain.tg svg{width:26px;height:26px}
+#stage.veiled{animation:veil 1s ease forwards}
+@keyframes veil{to{filter:blur(6px) brightness(.5) saturate(.4);opacity:.6}}
+
+/* scales: alchemical sigils */
+.coin{display:grid;place-items:center;position:relative}
+.coin svg{width:62%;height:62%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.coin.m1{color:#262a36;background:radial-gradient(circle at 35% 30%,#ffffff,#c3c8d4 55%,#5f6676);box-shadow:inset 0 -3px 0 #3c4250,0 3px 0 #000a}
+.coin.m2{color:#3a1606;background:radial-gradient(circle at 35% 30%,#ffd9bc,#c47c4a 55%,#6a3418);box-shadow:inset 0 -3px 0 #4a200a,0 3px 0 #000a}
+.coin.ok{filter:grayscale(.85) brightness(.5)}
+.coin.ok::after{content:"✓";position:absolute;top:-4px;inset-inline-end:-4px;width:17px;height:17px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:900;color:#0e2a14;background:#7ad68f;box-shadow:0 1px 0 #000a;filter:none}
+.coin.ok.l,.coin.ok.r{filter:grayscale(.5) brightness(.75)}
+.mc{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;vertical-align:middle;color:#3a2604;background:radial-gradient(circle at 35% 30%,#fff3c4,#d8b46a 60%,#8a6420)}
+.mc.m1{color:#262a36;background:radial-gradient(circle at 35% 30%,#fff,#b9bfcc 60%,#5f6676)}.mc.m2{color:#3a1606;background:radial-gradient(circle at 35% 30%,#ffd9bc,#c47c4a 60%,#6a3418)}
+.mc svg{width:72%;height:72%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.shist .grp{display:inline-flex;gap:2px;flex-wrap:wrap;align-items:center}
+.shist .vs{opacity:.7;margin:0 2px}
+.spick .mc{width:34px;height:34px}
+
+#newp{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px 0 16px;border-radius:99px;text-decoration:none;font-size:15px;font-weight:800;color:#d8c8a8;background:linear-gradient(#ffffff0f,#ffffff05);box-shadow:inset 0 0 0 1px #d8b46a55,0 3px 0 #000a;transition:transform .15s,box-shadow .2s}
+#newp::before{content:"";width:18px;height:18px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 1 1-2.3-5.6'/%3E%3Cpath d='M20 4v5h-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 1 1-2.3-5.6'/%3E%3Cpath d='M20 4v5h-5'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .4s}
+#newp:hover::before,#newp:active::before{transform:rotate(-200deg)}
+#newp:active{transform:translateY(2px);box-shadow:inset 0 0 0 1px #d8b46a88,0 1px 0 #000a}
+#play .row{margin-top:22px}
+.nb{touch-action:pan-x pan-y!important;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.nb.painting{touch-action:none!important}.nb.painting .nc{transition:none}
+.guide.folding .gb{transition:opacity .3s,transform .3s;opacity:0;transform:scale(.6) translateY(20px);transform-origin:0 100%}.guide.min{margin-bottom:6px}.guide.min .gp{width:44px;height:44px}
 </style>
 </head>
 <body data-g="map">
@@ -602,7 +694,7 @@ html:not([lang=ar]) .pp q::before{content:"“"}html:not([lang=ar]) .pp q::after
 <radialGradient id="isl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#b8f58f"/><stop offset=".6" stop-color="#55b93c"/><stop offset="1" stop-color="#2f7d22"/></radialGradient>
 <radialGradient id="isld" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff6b8"/><stop offset=".6" stop-color="#ffc83a"/><stop offset="1" stop-color="#d48a00"/></radialGradient>
 <radialGradient id="islr" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffb0b0"/><stop offset=".6" stop-color="#ec3a4a"/><stop offset="1" stop-color="#a5121f"/></radialGradient>
-</defs></svg>
+<linearGradient id="tearg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0ebff"/><stop offset=".5" stop-color="#a98bff"/><stop offset="1" stop-color="#4a2aa8"/></linearGradient></defs></svg>
 <header class="top">
   <button id="home" class="ib" aria-label="Back" hidden>→</button>
   <div class="brand">ما وراء الضباب</div>
@@ -626,9 +718,10 @@ html:not([lang=ar]) .pp q::before{content:"“"}html:not([lang=ar]) .pp q::after
 </main>
 
 <section id="play" hidden>
-  <div class="ph"><h2 id="pname"></h2>
+  <div class="ph"><h2 id="pname"></h2><button id="vesb" class="vesb" hidden aria-label="Vesper"></button>
     <div class="seg" id="seg"><button data-d="0">سهل</button><button data-d="1">متوسط</button><button data-d="2">صعب</button></div></div>
   <details class="rules"><summary id="rsum"></summary><p id="rules"></p></details>
+  <div class="hintrow"><button id="hintb" class="hintb" hidden></button></div>
   <div id="powers" class="powers" hidden></div>
   <div id="guide" class="guide" hidden></div>
   <div id="melt" class="melt" hidden><i id="melti"></i><span id="meltt">الجليد عم يذوب</span></div>
@@ -639,7 +732,10 @@ html:not([lang=ar]) .pp q::before{content:"“"}html:not([lang=ar]) .pp q::after
 
 <div id="story" class="ov" hidden><div class="spanel" id="spanel"><div id="sart"></div><p id="stext"></p><div class="sdots" id="sdots"></div><button class="btn solid" id="snext">كمّل</button></div></div>
 <div id="daily" class="ov" hidden><div class="dpanel"><small id="dlab"></small><h2 id="dtitle"></h2><p id="dmsg2"></p><div class="dgrid" id="dgrid"></div><button class="btn solid" id="dclaim"></button></div></div>
+<button id="shopb" class="shopb"></button>
 <div id="toast" class="toast" hidden></div>
+<div id="shop" class="ov" hidden><div class="vpanel" id="vpanel"></div></div>
+<div id="namev" class="ov" hidden><div class="npanel"><svg viewBox="0 0 100 100" class="nlogo"><circle cx="50" cy="50" r="44" fill="#d8b46a" opacity=".12"/><path d="M50 12q-20 8-22 40l-4 34h52l-4-34Q70 20 50 12z" fill="#1e1730"/><ellipse cx="44" cy="50" rx="3" ry="2" fill="#ffd34d"/><ellipse cx="56" cy="50" rx="3" ry="2" fill="#ffd34d"/></svg><h2 id="nt"></h2><input id="nin" maxlength="24" autocomplete="nickname"><p id="nnote"></p><button class="btn solid" id="ngo"></button><button class="link" id="nskip"></button><div class="nlang"><button data-lang="ar">العربية</button><button data-lang="en">English</button><button data-lang="tr">Türkçe</button></div></div></div>
 <div id="book" class="ov" hidden><div class="bookin" id="bookin"></div></div>
 <div id="langov" class="ov langov" hidden><div class="lpanel"><h3 id="langt"></h3><button class="btn" data-lang="ar">العربية</button><button class="btn" data-lang="en">English</button><button class="btn" data-lang="tr">Türkçe</button></div></div>
 <div id="done" class="ov" hidden><div class="panel">
@@ -659,7 +755,7 @@ const UI={
  loading:{ar:'يُحضَّر اللغز…',en:'Preparing the puzzle…',tr:'Bulmaca hazırlanıyor…'},
  rules:{ar:'القواعد',en:'Rules',tr:'Kurallar'},
  newPuzzle:{ar:'لغز جديد',en:'New puzzle',tr:'Yeni bulmaca'},
- restart:{ar:'أعِد هذا اللغز',en:'Restart this puzzle',tr:'Bu bulmacayı yeniden başlat'},
+ restart:{ar:'أعِد هذا اللغز',en:'Restart this puzzle',tr:'Baştan başla'},
  clearAll:{ar:'امسح الكل',en:'Clear all',tr:'Hepsini sil'},
  undo:{ar:'تراجع',en:'Undo',tr:'Geri al'},
  erase:{ar:'محو',en:'Erase',tr:'Sil'},
@@ -765,7 +861,7 @@ const GT={
  takuzu:{name:{ar:'شمسٌ وقمر',en:'Sun & Moon',tr:'Güneş ve Ay'},en:'Takuzu · Binairo',short:{ar:'لا ثلاثة متتالية من النوع نفسه، والعدد متساوٍ.',en:'Never three alike in a row; equal suns and moons.',tr:'Yan yana üç aynısı yok; güneş ve ay eşit.'},
   rules:{ar:'املأ الشبكة بالشموس والأقمار. لا يجوز أن تتتالى ثلاثةٌ من النوع نفسه أفقيًّا أو عموديًّا، ويتساوى عدد الشموس والأقمار في كل صف وعمود، ولا يتطابق صفّان ولا عمودان. اللمسة الأولى شمس، والثانية قمر، والثالثة تُفرغ الخانة. الخانات ذات النقطة البيضاء ثابتة.',en:'Fill the grid with suns and moons. Never three of a kind in a row or column; each row and column holds equal numbers of each; no two rows or columns are identical. Tap: sun, again: moon, again: empty. Cells with a white dot are fixed.',tr:'Izgarayı güneş ve aylarla doldur. Satırda ya da sütunda aynı türden üç tane yan yana gelemez; her satır ve sütunda sayıları eşit olmalı; iki satır ya da sütun aynı olamaz. Dokun: güneş, tekrar: ay, tekrar: boş. Beyaz noktalı kareler sabittir.'}},
  nono:{name:{ar:'النقش الخفي',en:'Hidden Glyph',tr:'Gizli Nakış'},en:'Nonogram',short:{ar:'الأرقام ترشدك، فتنكشف صورةٌ مخفيّة.',en:'The numbers guide you to a hidden image.',tr:'Sayılar seni gizli bir resme götürür.'},
-  rules:{ar:'كل رقم بجانب الصف أو فوق العمود هو طول مجموعةٍ متتالية من الخانات الملوّنة، بالترتيب نفسه، وبين كل مجموعتين خانةٌ فارغة على الأقل. لوّن الخانات الصحيحة، وضع × على ما تتيقّن أنه فارغ. يمكنك السحب لتلوين عدّة خانات.',en:'Each number beside a row or above a column is the length of a run of filled cells, in that order, with at least one blank between runs. Fill the right cells and mark × where you are sure it’s empty. Drag to paint several at once.',tr:'Satırın yanındaki ya da sütunun üstündeki her sayı, sırasıyla dolu karelerden oluşan bir dizinin uzunluğudur; diziler arasında en az bir boş kare olur. Doğru kareleri boya, boş olduğundan emin olduklarına × koy. Sürükleyerek çoklu boyayabilirsin.'}},
+  rules:{ar:'كل رقم بجانب الصف أو فوق العمود هو طول مجموعةٍ متتالية من الخانات الملوّنة، بالترتيب نفسه، وبين كل مجموعتين خانةٌ فارغة على الأقل. لوّن الخانات الصحيحة، وضع × على ما تتيقّن أنه فارغ. لتلوين عدّة خانات دفعةً واحدة: اضغط مطوّلًا على خانة حتى يهتزّ الهاتف، ثم اسحب. والسحب السريع يحرّك الشاشة فقط.',en:'Each number beside a row or above a column is the length of a run of filled cells, in that order, with at least one blank between runs. Fill the right cells and mark × where you are sure it’s empty. To paint several at once, press and hold a cell until it buzzes, then slide. A quick swipe just scrolls the screen.',tr:'Satırın yanındaki ya da sütunun üstündeki her sayı, sırasıyla dolu karelerden oluşan bir dizinin uzunluğudur; diziler arasında en az bir boş kare olur. Doğru kareleri boya, boş olduğundan emin olduklarına × koy. Birden çok kare boyamak için bir kareye titreşene kadar basılı tut, sonra kaydır. Hızlı kaydırma sadece ekranı kaydırır.'}},
  hashi:{name:{ar:'الجسور',en:'Bridges',tr:'Köprüler'},en:'Hashiwokakero',short:{ar:'صِلِ الجزر بجسورٍ وفق أرقامها.',en:'Link the isles with bridges by their numbers.',tr:'Adaları sayılarına göre köprülerle bağla.'},
   rules:{ar:'صِلِ الجزر بجسورٍ مستقيمة أفقية أو عمودية. الرقم على كل جزيرة هو عدد الجسور الخارجة منها. بين أي جزيرتين جسرٌ أو جسران على الأكثر، ولا تتقاطع الجسور، ويجب أن تتصل الجزر كلّها. اسحب من جزيرة نحو جارتها، أو المس جزيرتين متتاليتين، أو المس الفراغ بينهما.',en:'Join the isles with straight bridges. Each number is how many bridges leave that isle. At most two between any pair; bridges never cross; all isles must end up connected. Drag from an isle toward a neighbour, tap two isles in turn, or tap the gap between them.',tr:'Adaları düz köprülerle bağla. Her sayı o adadan çıkan köprü sayısıdır. İki ada arasında en fazla iki köprü olur; köprüler kesişmez; tüm adalar birbirine bağlanmalı. Bir adadan komşusuna sürükle, iki adaya sırayla dokun ya da aradaki boşluğa dokun.'}},
  zip:{name:{ar:'درب الأرواح',en:'Spirit Path',tr:'Ruhlar Yolu'},en:'Zip',short:{ar:'ارسم خطًّا واحدًا يمرّ بكل الخانات وبالترتيب.',en:'One line through every cell, in order.',tr:'Her kareden sırayla geçen tek çizgi.'},
@@ -946,6 +1042,38 @@ const LORE={ar:['الضباب يأكل الذكريات قبل الاسماء','
  tr:['SİS İSİMLERDEN ÖNCE ANILARI YER','EN PARLAK ÇIRAĞIM BENİ TERK ETTİ','YAPTIĞIM HER KİLİDİN ANAHTARI AKILDA','CASPİAN OĞLU İÇİN DENİZİNİ SATTI','AĞAÇLAR GÖZLERİN GÖREMEDİĞİNİ GÖRÜR','ASHGRAVE IŞIKTAN ÖLÜMDEN ÇOK KORKAR','KULENİN ALTINDA KİMSENİN AÇMADIĞI BİR KAPI VAR','ADINI UNUTAN SİSİN PARÇASI OLUR']};
 const ABC={ar:'ابتثجحخدذرزسشصضطظعغفقكلمنهوي',en:'ABCDEFGHIJKLMNOPQRSTUVWXYZ',tr:'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ'};
 Object.assign(UI,{
+ sealHint:{ar:n=>'ختم الميزانُ كلَّ عملةٍ ثبتت براءتها · بقي '+n+' مشكوكًا فيها',en:n=>'Every proven-genuine coin is sealed · '+n+' suspects left',tr:n=>'Masum olduğu kanıtlanan her para mühürlendi · '+n+' şüpheli kaldı'},
+ sMark:{ar:'ختم',en:'Seal',tr:'Mühür'},
+ sMarkOn:{ar:'المس العملات التي تراها سليمة لتختمها — لن يصحّح لك أحد',en:'Tap coins you believe are genuine to seal them — no one will correct you',tr:'Gerçek olduğuna inandığın paralara dokunup mühürle — kimse seni düzeltmeyecek'},
+ redo:{ar:'إعادة',en:'Redo',tr:'Yinele'},
+ vName:{ar:'فِسبر العجوز',en:'Old Vesper',tr:'Yaşlı Vesper'},
+ vTitle:{ar:'بائعُ الطرقات المختصرة',en:'Peddler of Shortcuts',tr:'Kestirme Yolların Satıcısı'},
+ tearN:{ar:'دمعة الحارس',en:'Warden’s Tear',tr:'Muhafız Gözyaşı'},
+ tears:{ar:'دموع الحرّاس',en:'Warden’s Tears',tr:'Muhafız Gözyaşları'},
+ vShop:{ar:'دكّان فِسبر',en:'Vesper’s Stall',tr:'Vesper’in Tezgâhı'},
+ vQuotes:{ar:['كلُّ حارسٍ يسقط يذرف دمعةً واحدة… وأنا أجمعها.','الطريقُ المختصر له ثمن، والثمنُ دائمًا دمعة.','لن أريك الحلّ يا صغير. سأريك ما بعده فقط.','الضبابُ يفتح لمن يدفع… لا لمن يفهم.'],en:['Every warden who falls sheds a single tear… and I collect them.','A shortcut has a price, and the price is always a tear.','I won’t show you the answer, little one. Only what lies beyond it.','The mist opens for those who pay… not for those who understand.'],tr:['Düşen her muhafız tek bir gözyaşı döker… ben de onları toplarım.','Kestirmenin bir bedeli var; bedel hep bir gözyaşı.','Sana çözümü göstermem, ufaklık. Yalnızca ötesini.','Sis, anlayana değil… ödeyene açılır.']},
+ vSkipH:{ar:'اعبُر هذه المرحلة',en:'Pass this stage',tr:'Bu aşamayı geç'},
+ vSkipMapH:{ar:n=>'اعبُر: '+n,en:n=>'Pass: '+n,tr:n=>'Geç: '+n},
+ vSkipP:{ar:'يفتح لك فِسبر الطريق دون أن يكشف الحل. تنال نجمةً واحدة ولا ذهب.',en:'Vesper opens the way without revealing the answer. One star, no gold.',tr:'Vesper çözümü göstermeden yolu açar. Bir yıldız, altın yok.'},
+ vBossP:{ar:'تعبر الحارس وتنال قوّته، لكنه لن يذرف دمعةً لمن لم يهزمه بنفسه.',en:'You pass the warden and gain its power — but it sheds no tear for one who didn’t beat it.',tr:'Muhafızı geçer, gücünü alırsın — ama onu kendin yenmediğin için gözyaşı dökmez.'},
+ vBuy:{ar:'اشترِ',en:'Buy',tr:'Satın al'},vSure:{ar:'متأكد؟ اضغط ثانيةً',en:'Sure? Tap again',tr:'Emin misin? Tekrar dokun'},
+ vPoor:{ar:n=>'تنقصك '+n,en:n=>'You need '+n+' more',tr:n=>n+' tane daha lazım'},
+ vNone:{ar:'لا تملك أي دمعة بعد. اهزم حارس جزيرتك لتنال أولى دموعك.',en:'You have no tears yet. Defeat your island’s warden to earn the first.',tr:'Henüz gözyaşın yok. İlkini kazanmak için adanın muhafızını yen.'},
+ vEarn:{ar:'لا تُنال الدموع إلا من الحرّاس: دمعةٌ واحدة عن كلّ حارسٍ تهزمه.',en:'Tears come only from wardens: one for each warden you defeat.',tr:'Gözyaşı yalnızca muhafızlardan gelir: yendiğin her muhafız için bir tane.'},
+ vReplay:{ar:'عبرتَ هذه المرحلة من قبل. فِسبر لا يبيعك طريقًا تعرفه.',en:'You’ve already passed this stage. Vesper won’t sell you a road you know.',tr:'Bu aşamayı zaten geçtin. Vesper bildiğin yolu sana satmaz.'},
+ vDone:{ar:'لقد عبرتَ كلّ شيء. لم يبق ما أبيعه لك.',en:'You’ve crossed it all. Nothing left to sell you.',tr:'Her şeyi geçtin. Satacak bir şeyim kalmadı.'},
+ vPrices:{ar:['المراحل ١–٤','المراحل ٥–٨','الحارس'],en:['Stages 1–4','Stages 5–8','Warden'],tr:['Aşama 1–4','Aşama 5–8','Muhafız']},
+ vClose:{ar:'أغلِق',en:'Close',tr:'Kapat'},
+ skipT:{ar:'عبرتَ في الضباب',en:'Passed through the mist',tr:'Sisin içinden geçtin'},
+ skipMsg:{ar:'فتح فِسبر الطريق… ولن تعرف أبدًا كيف كان يُحلّ.',en:'Vesper opened the way… you’ll never know how it was solved.',tr:'Vesper yolu açtı… nasıl çözüldüğünü asla bilmeyeceksin.'},
+ gotTear:{ar:'+١ دمعة حارس — اصرفها عند فِسبر',en:'+1 Warden’s Tear — spend it at Vesper’s',tr:'+1 Muhafız Gözyaşı — Vesper’de harca'},
+ buyHint:{ar:'تلميح',en:'Hint',tr:'İpucu'},
+ hintUsed:{ar:'انكشفت خطوة صحيحة — أقصى ما تناله الآن نجمتان',en:'A correct step revealed — max two stars now',tr:'Doğru bir adım açıldı — artık en fazla iki yıldız'},
+ hintFree:{ar:'انكشفت خطوة صحيحة',en:'A correct step revealed',tr:'Doğru bir adım açıldı'},
+ nameT:{ar:'ما اسمك أيها الرحّالة؟',en:'What is your name, Wayfarer?',tr:'Adın ne, Gezgin?'},
+ nameNote:{ar:'سيصل اسمك إلى صاحب اللعبة ليعرف من لعبها، ولا يُجمع أي شيءٍ آخر. يمكنك التخطّي.',en:'Your name will be shared with the game’s creator so they know who played. Nothing else is collected. You can skip.',tr:'Adın, kimin oynadığını bilmesi için oyunun yapımcısıyla paylaşılır. Başka hiçbir şey toplanmaz. Atlayabilirsin.'},
+ namePh:{ar:'اسمك',en:'Your name',tr:'Adın'},nameGo:{ar:'ابدأ الرحلة',en:'Begin the journey',tr:'Yolculuğa başla'},nameSkip:{ar:'تخطَّ',en:'Skip',tr:'Atla'},
+ hello:{ar:n=>'أهلًا بك يا '+n,en:n=>'Welcome, '+n,tr:n=>'Hoş geldin, '+n},
  playSignal:{ar:'شغّل الإشارة',en:'Play signal',tr:'Sinyali oynat'},morseTable:{ar:'جدول مورس',en:'Morse table',tr:'Mors tablosu'},
  wrongWord:{ar:'ليست هذه الكلمة. استمع مرةً أخرى.',en:'That’s not the word. Listen again.',tr:'Bu kelime değil. Tekrar dinle.'},
  nextLetter:{ar:x=>'الحرف التالي هو «'+x+'»',en:x=>'The next letter is “'+x+'”',tr:x=>'Sıradaki harf “'+x+'”'},
@@ -973,12 +1101,12 @@ Object.assign(GT,{
  abjad:{name:{ar:'حساب الجُمَّل',en:'The Abjad Lock',tr:'Ebced Kilidi'},en:'Abjad numerals',short:{ar:'لكل حرفٍ قيمة؛ اجمعها لتفتح القفل.',en:'Every letter has a value — add them to open the lock.',tr:'Her harfin bir değeri var — toplayıp kilidi aç.'},
   rules:{ar:'حساب الجُمَّل طريقةٌ عربية قديمة لكتابة الأعداد بالحروف: ا = ١، ب = ٢، ج = ٣… حتى غ = ١٠٠٠. على الحجر كلمةٌ منقوشة؛ اجمع قيم حروفها من الجدول، واكتب المجموع لتفتح القفل. المس حرفًا من الكلمة ليضيء في الجدول.',en:'Abjad is an ancient Arabic way of writing numbers with letters: ا = 1, ب = 2, ج = 3 … up to غ = 1000. A word is carved on the stone: add up the values of its letters from the table and enter the total to open the lock. Tap a letter of the word to light it up in the table.',tr:'Ebced, sayıları harflerle yazmanın eski bir Arap yöntemidir: ا = 1, ب = 2, ج = 3 … غ = 1000’e kadar. Taşa bir kelime kazınmış; harflerinin değerlerini tablodan topla ve kilidi açmak için toplamı gir. Tabloda parlaması için kelimedeki bir harfe dokun.'}},
  scales:{name:{ar:'ميزان التاجر',en:'The Merchant’s Scales',tr:'Tüccarın Terazisi'},en:'Counterfeit Coin',short:{ar:'جِد العملة المزيّفة بوزناتٍ قليلة.',en:'Find the fake coin in a few weighings.',tr:'Az tartıyla sahte parayı bul.'},
-  rules:{ar:'بين العملات عملةٌ مزيّفة. المس عملةً لتضعها في الكفّة اليسرى، ومرةً ثانية لليمنى، وثالثة لإعادتها. ضع العدد نفسه في الكفّتين واضغط «زِن». وزناتك محدودة، فإذا تيقّنتَ فاضغط «اتّهم» ثم المس العملة. في السهل والمتوسط المزيّفة أخفّ، وفي الصعب قد تكون أخفّ أو أثقل وعليك أن تحدّد. احذر: الميزان مسحور، ولن ينفعك التخمين.',en:'One coin is counterfeit. Tap a coin to put it on the left pan, again for the right, a third time to take it back. Put equal numbers on both pans and press Weigh. Weighings are limited; when you’re sure, press Accuse and tap the coin. On Easy and Medium the fake is lighter; on Hard it may be lighter or heavier and you must say which. Beware: the scales are enchanted — guessing won’t save you.',tr:'Paralardan biri sahte. Bir paraya dokun: sol kefe, tekrar: sağ kefe, üçüncü kez: geri. İki kefeye eşit sayıda koy ve Tart’a bas. Tartma hakkın sınırlı; emin olunca Suçla’ya bas ve paraya dokun. Kolay ve Ortada sahte para daha hafif; Zorda hafif ya da ağır olabilir ve hangisi olduğunu söylemelisin. Dikkat: terazi büyülü — tahmin seni kurtarmaz.'}},
+  rules:{ar:'بين العملات عملةٌ مزيّفة، وكل العملات الأخرى متساوية الوزن تمامًا؛ فالنقش على العملة اسمُها لا وزنها. المس عملةً لتضعها في الكفّة اليسرى، ومرةً ثانية لليمنى، وثالثة لإعادتها. ضع العدد نفسه في الكفّتين واضغط «زِن». وزناتك محدودة، فإذا تيقّنتَ فاضغط «اتّهم» ثم المس العملة. في السهل والمتوسط المزيّفة أخفّ، وفي الصعب قد تكون أخفّ أو أثقل وعليك أن تحدّد. زر «ختم» يتيح لك أن تختم ✓ ما تراه سليمًا لتنظّم أفكارك، ولا يصحّحك أحد. احذر: الميزان مسحور، ولن ينفعك التخمين.',en:'One coin is counterfeit; all the others weigh exactly the same — the sigil is a coin’s name, not its weight. Tap a coin to put it on the left pan, again for the right, a third time to take it back. Put equal numbers on both pans and press Weigh. Weighings are limited; when you’re sure, press Accuse and tap the coin. On Easy and Medium the fake is lighter; on Hard it may be lighter or heavier and you must say which. The Seal button lets you mark ✓ coins you believe are genuine, to keep track — nobody checks your seals. Beware: the scales are enchanted — guessing won’t save you.',tr:'Paralardan biri sahte; diğerlerinin hepsi tam olarak aynı ağırlıkta — üstündeki mühür paranın adıdır, ağırlığı değil. Bir paraya dokun: sol kefe, tekrar: sağ kefe, üçüncü kez: geri. İki kefeye eşit sayıda koy ve Tart’a bas. Tartma hakkın sınırlı; emin olunca Suçla’ya bas ve paraya dokun. Kolay ve Ortada sahte para daha hafif; Zorda hafif ya da ağır olabilir ve hangisi olduğunu söylemelisin. Mühür düğmesiyle gerçek olduğuna inandığın paraları ✓ ile işaretleyebilirsin — kimse kontrol etmez. Dikkat: terazi büyülü — tahmin seni kurtarmaz.'}},
  binary:{name:{ar:'مصابيح القبو',en:'Vault Lamps',tr:'Mahzen Lambaları'},en:'Binary numbers',short:{ar:'أضئ المصابيح الصحيحة لتكتب العدد بالنظام الثنائي.',en:'Light the right lamps to write the number in binary.',tr:'Sayıyı ikili sistemde yazmak için doğru lambaları yak.'},
   rules:{ar:'لكل مصباحٍ قيمة، وكل مصباحٍ ضِعفُ الذي يليه: …، ١٦، ٨، ٤، ٢، ١. أضئ المصابيح التي يساوي مجموعها العدد المطلوب؛ هكذا تكتب الحواسيب الأعداد. افتح القفل ثلاث مرات لتفوز. في السهل تظهر القيم والمجموع، وفي المتوسط عليك أن تتذكّرها، وفي الصعب يُعطى العدد عمليةً حسابية.',en:'Each lamp has a value, each double the next: …, 16, 8, 4, 2, 1. Light the lamps whose values add up to the target — this is how computers write numbers. Open the lock three times to win. On Easy the values and total are shown; on Medium you must remember them; on Hard the target is given as a sum to work out.',tr:'Her lambanın bir değeri var, her biri bir sonrakinin iki katı: …, 16, 8, 4, 2, 1. Toplamı hedefe eşit olan lambaları yak — bilgisayarlar sayıları böyle yazar. Kazanmak için kilidi üç kez aç. Kolayda değerler ve toplam görünür; Ortada hatırlaman gerekir; Zorda hedef bir işlem olarak verilir.'}}});
 Object.assign(TIP,{morse:{ar:'أكثر الحروف شيوعًا: E نبضةٌ قصيرة واحدة، وT نبضةٌ طويلة واحدة.',en:'Common letters: E is one short pulse, T one long.',tr:'Yaygın harfler: E tek kısa, T tek uzun sinyal.'},
  abjad:{ar:'اجمع الآحاد أولًا، ثم العشرات، ثم المئات.',en:'Add the ones first, then tens, then hundreds.',tr:'Önce birlikleri, sonra onlukları, sonra yüzlükleri topla.'},
- scales:{ar:'قسّم العملات المشكوك فيها ثلاث مجموعاتٍ متساوية: اثنتان على الميزان وواحدة جانبًا.',en:'Split the suspects into three equal groups: two on the scales, one aside.',tr:'Şüphelileri üç eşit gruba ayır: ikisi terazide, biri kenarda.'},
+ scales:{ar:'قسّم العملات المشكوك فيها ثلاث مجموعاتٍ متساوية: اثنتان على الميزان وواحدة جانبًا. فللميزان ثلاثة أجوبة لا اثنان.',en:'Split the suspects into three equal groups: two on the scales, one aside. The scales have three answers, not two.',tr:'Şüphelileri üç eşit gruba ayır: ikisi terazide, biri kenarda. Terazinin iki değil üç cevabı var.'},
  binary:{ar:'ابدأ بأكبر مصباحٍ لا تتجاوز قيمته العدد، ثم انتقل إلى ما بعده.',en:'Start with the biggest lamp that doesn’t exceed the target, then move on.',tr:'Hedefi aşmayan en büyük lambadan başla, sonra ilerle.'}});
 const BOOK_INTRO={ar:'هذا دفتر آشغريف. كتب فيه أسماء أتباعه وأسرارهم، وخبّأ صفحاته في طلاسم لا يفكّها إلا عقلٌ صبور. كل صفحةٍ تجدها تقرّبك من الحقيقة.',en:'This is Ashgrave’s book. In it he wrote the names and secrets of his followers, and hid its pages in ciphers only a patient mind can break. Every page you find brings you closer to the truth.',tr:'Bu, Ashgrave’in defteri. Adamlarının adlarını ve sırlarını buraya yazdı, sayfalarını ancak sabırlı bir aklın çözebileceği tılsımlara sakladı. Bulduğun her sayfa seni gerçeğe yaklaştırır.'};
 const BOOK_SECRET={ar:'أنا من فتح «كتاب الضباب» أول مرة. كنتُ صبيًّا، وأردتُ أن أحفظ صوت أمي قبل أن أنساه. لكن معلّمي رأى ما في الكتاب، فأخذه مني، وصار آشغريف الذي تعرفه. لهذا أمشي معك أيها الرحّالة: لا لأنقذ المملكة… بل لأُصلح ما أفسدتُه أنا. — ويك',en:'I was the one who first opened the Book of Mist. I was a boy, and I wanted to keep my mother’s voice before I forgot it. But my master saw what the book held, took it from me, and became the Ashgrave you know. That is why I walk with you, Wayfarer: not to save the kingdom… but to mend what I broke. — Wick',tr:'Sis Kitabı’nı ilk açan bendim. Bir çocuktum ve unutmadan önce annemin sesini saklamak istedim. Ama ustam kitabın içindekini gördü, onu elimden aldı ve tanıdığın Ashgrave oldu. Bu yüzden seninle yürüyorum, Gezgin: krallığı kurtarmak için değil… kendi bozduğumu onarmak için. — Wick'};
@@ -1225,8 +1353,23 @@ nono:{name:'رسم بالأرقام',en:'Nonogram · Picross',short:'الأرق�
   $('mf').onclick=()=>{this.mode=1;$('mf').classList.add('on');$('mx').classList.remove('on')};
   $('mx').onclick=()=>{this.mode=2;$('mx').classList.add('on');$('mf').classList.remove('on')};
   $('nclr').onclick=()=>{this.st.fill(0);this.draw()};
-  drag($('nbd'),'.nc',i=>this.st[i]===this.mode?0:this.mode,(i,val,first)=>{if(this.st[i]!==val&&(first||!(val&&this.st[i]&&this.st[i]!==val))){this.st[i]=val;buzz(4);this.draw()}},null,true);
-  this.draw()},
+  this.paint($('nbd'));
+  this.draw();
+  },
+ /* tap = one cell; hold ~¼s then slide = paint many; quick swipe = scroll the page */
+ paint(root){let g=null;const HOLD=230;
+  const at=(x,y)=>{const el=document.elementFromPoint(x,y),c=el&&el.closest('.nc');return c&&root.contains(c)?+c.dataset.i:null};
+  const put=(i,first)=>{const val=g.val;if(this.st[i]!==val&&(first||!(val&&this.st[i]&&this.st[i]!==val))){this.st[i]=val;buzz(4);this.draw()}};
+  const arm=()=>{if(!g||g.armed)return;g.armed=true;root.classList.add('painting');buzz(18);tone(520,.05,'triangle',.04);put(g.i0,true)};
+  root.addEventListener('pointerdown',e=>{if(solved)return;const i=at(e.clientX,e.clientY);if(i===null)return;
+   g={i0:i,last:i,x:e.clientX,y:e.clientY,val:this.st[i]===this.mode?0:this.mode,armed:false,touch:e.pointerType!=='mouse'};
+   if(!g.touch){e.preventDefault();arm()}else g.tm=setTimeout(arm,HOLD)});
+  root.addEventListener('pointermove',e=>{if(!g)return;
+   if(!g.armed){if(Math.hypot(e.clientX-g.x,e.clientY-g.y)>10){clearTimeout(g.tm);g=null}return}
+   const i=at(e.clientX,e.clientY);if(i===null||i===g.last)return;g.last=i;put(i)});
+  root.addEventListener('touchmove',e=>{if(g&&g.armed&&e.cancelable)e.preventDefault()},{passive:false});
+  const end=e=>{if(!g)return;clearTimeout(g.tm);if(!g.armed&&e.type==='pointerup'&&!solved)put(g.i0,true);g=null;root.classList.remove('painting')};
+  root.addEventListener('pointerup',end);root.addEventListener('pointercancel',end)},
  draw(){const{n,rows,cols,s}=this.P,st=this.st;
   document.querySelectorAll('.nc').forEach((el,i)=>{el.classList.toggle('f',st[i]===1);el.classList.toggle('x',st[i]===2)});
   const same=(a,b)=>a.join()===b.join();
@@ -1259,16 +1402,19 @@ takuzu:{name:'شمس وقمر',en:'Takuzu · Binairo',short:'شموس وأقما
  rules:'عبّي الشبكة بشموس وأقمار. ممنوع ٣ ورا بعض من نفس النوع، لا بالصف ولا بالعمود. وكل صف وكل عمود لازم يكون فيه عدد الشموس نفس عدد الأقمار، وما في صفين متطابقين ولا عمودين متطابقين. اضغط على المربع: أول ضغطة شمس، والتانية بتقلبه قمر، والتالتة بتفضّيه. المربعات اللي فيها نقطة بيضا ثابتة وما بتتغيّر.',
  setup(d){const P=genTakuzu(d);this.P=P;this.st=P.g.slice();const n=P.n;
   stage.innerHTML=`<div class="tk" id="tk" style="--n:${n}">`+range(n*n).map(i=>`<button class="tc" data-i="${i}" aria-label="cell"><span class="fl"><i class="fc f0">${SUN}</i><i class="fc f1">${MOON}</i></span></button>`).join('')+'</div>';
-  tools.innerHTML='<button class="btn" id="tclr">'+u('clearAll')+'</button>';
-  $('tclr').onclick=()=>{this.st=this.P.g.slice();this.draw()};
-  $('tk').onclick=e=>{const t=e.target.closest('[data-i]');if(!t||solved)return;const i=+t.dataset.i;if(this.P.g[i]>=0)return;this.st[i]=this.st[i]===-1?0:this.st[i]===0?1:-1;buzz(5);tone(this.st[i]===0?520:this.st[i]===1?660:400,.04,'triangle');this.draw()};
+  this.hist=[];this.fut=[];
+  tools.innerHTML=`<button class="btn urb" id="tun" aria-label="${u('undo')}">${UNDO}<span>${u('undo')}</span></button><button class="btn" id="tclr">${u('clearAll')}</button><button class="btn urb" id="tre" aria-label="${u('redo')}">${REDO}<span>${u('redo')}</span></button>`;
+  $('tclr').onclick=()=>{if(solved||this.st.every((v,i)=>v===this.P.g[i]))return;this.rec();this.st=this.P.g.slice();tone(300,.08,'triangle',.04);this.draw()};
+  $('tun').onclick=()=>this.step(-1);$('tre').onclick=()=>this.step(1);
+  $('tk').onclick=e=>{const t=e.target.closest('[data-i]');if(!t||solved)return;const i=+t.dataset.i;if(this.P.g[i]>=0){t.classList.remove('nope');void t.offsetWidth;t.classList.add('nope');tone(180,.06,'sine',.04);return}this.rec();this.st[i]=this.st[i]===-1?0:this.st[i]===0?1:-1;buzz(5);tone(this.st[i]===0?520:this.st[i]===1?660:400,.04,'triangle');this.draw()};
   this.draw()},
  draw(){const{n,g}=this.P,a=this.st,bad=new Set();
   for(const isR of[true,false])for(let l=0;l<n;l++){const id=k=>isR?l*n+k:k*n+l;
    for(let s=0;s<n-2;s++){const x=a[id(s)];if(x>=0&&x===a[id(s+1)]&&x===a[id(s+2)])[0,1,2].forEach(k=>bad.add(id(s+k)))}
    for(const v of[0,1]){const c=range(n).filter(k=>a[id(k)]===v);if(c.length>n/2)c.forEach(k=>bad.add(id(k)))}
    if(range(n).every(k=>a[id(k)]>=0))for(let m=l+1;m<n;m++){const id2=k=>isR?m*n+k:k*n+m;if(range(n).every(k=>a[id(k)]===a[id2(k)]))range(n).forEach(k=>{bad.add(id(k));bad.add(id2(k))})}}
-  document.querySelectorAll('.tc').forEach((el,i)=>el.className='tc'+(a[i]===0?' a':a[i]===1?' b':'')+(g[i]>=0?' g':'')+(bad.has(i)?' err':''));
+  document.querySelectorAll('.tc').forEach((el,i)=>el.className='tc'+(el.classList.contains('urf')?' urf':'')+(a[i]===0?' a':a[i]===1?' b':'')+(g[i]>=0?' g':'')+(bad.has(i)?' err':''));
+  const un=$('tun'),re=$('tre');if(un){un.disabled=solved||!this.hist.length;re.disabled=solved||!this.fut.length}
   if(!bad.size&&a.every(v=>v>=0)){$('tk').classList.add('won');win()}}
 },
 hashi:{name:'الجسور',en:'Hashiwokakero',short:'وصّل الجزر بجسور حسب الأرقام.',
@@ -1281,16 +1427,29 @@ hashi:{name:'الجسور',en:'Hashiwokakero',short:'وصّل الجزر بجس�
   this.sel=-1;let g=null;
   const pt=e=>{const sv=$('hs'),r=sv.getBoundingClientRect(),W=this.P.W+.2;return[(e.clientX-r.left)/r.width*W-.1,(e.clientY-r.top)/r.height*W-.1]};
   const near=([x,y])=>{let best=-1,bd=.6;this.P.isl.forEach((a,i)=>{const d=Math.hypot(a.x+.5-x,a.y+.5-y);if(d<bd){bd=d;best=i}});return best};
-  stage.onpointerdown=e=>{if(solved||!$('hs'))return;const p=pt(e);g={p,i:near(p),fired:false,t:e.target};if(g.i>=0){e.preventDefault();try{stage.setPointerCapture(e.pointerId)}catch(_){}}};
-  stage.onpointermove=e=>{if(!g||g.i<0||g.fired)return;const p=pt(e),dx=p[0]-g.p[0],dy=p[1]-g.p[1];if(Math.max(Math.abs(dx),Math.abs(dy))<.55)return;
-   const a=this.P.isl[g.i],h=Math.abs(dx)>Math.abs(dy),sg=h?Math.sign(dx):Math.sign(dy);
+  const clearRope=()=>{const r=$('hrope');if(r)r.remove();document.querySelectorAll('.hi.tgt').forEach(e=>e.classList.remove('tgt'))};
+  const rope=(x1,y1,x2,y2,ok,w)=>{const sv=$('hs');if(!sv)return;let r=$('hrope');if(!r){r=document.createElementNS('http://www.w3.org/2000/svg','g');r.id='hrope';const isl=sv.querySelector('.hi');sv.insertBefore(r,isl)}
+    const L=`x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"`;r.setAttribute('class','rope'+(ok?' ok':'')+(w?' bad':''));
+    r.innerHTML=`<line ${L} class="rs1"/><line ${L} class="rs2"/><line ${L} class="rs3"/><circle cx="${x2}" cy="${y2}" r=".13" class="rknot"/>`};
+  stage.onpointerdown=e=>{if(solved||!$('hs'))return;const p=pt(e);g={p,i:near(p),moved:false,t:e.target,k:-1,frac:0,step:0};if(g.i>=0){e.preventDefault();try{stage.setPointerCapture(e.pointerId)}catch(_){}tone(520,.03,'triangle')}};
+  stage.onpointermove=e=>{if(!g||g.i<0||solved)return;const p=pt(e),dx=p[0]-g.p[0],dy=p[1]-g.p[1];if(!g.moved&&Math.max(Math.abs(dx),Math.abs(dy))<.25)return;
+   if(!g.moved){g.moved=true;this.sel=-1;document.querySelectorAll('.hi.sel').forEach(x=>x.classList.remove('sel'))}
+   const a=this.P.isl[g.i],ax=a.x+.5,ay=a.y+.5,h=Math.abs(dx)>=Math.abs(dy),sg=(h?Math.sign(dx):Math.sign(dy))||1;
    const k=this.pairs.findIndex(q=>q.h===h&&(q.i===g.i||q.j===g.i)&&(()=>{const o=this.P.isl[q.i===g.i?q.j:q.i];return h?Math.sign(o.x-a.x)===sg:Math.sign(o.y-a.y)===sg})());
-   g.fired=true;this.sel=-1;if(k>=0)this.tap(k);else this.draw()};
-  stage.onpointerup=e=>{if(!g)return;const G0=g;g=null;if(G0.fired||solved)return;
+   const along=Math.abs(h?dx:dy);document.querySelectorAll('.hi.tgt').forEach(x=>x.classList.remove('tgt'));
+   if(k<0){const l=Math.min(along,.45);g.k=-1;g.frac=0;rope(ax,ay,ax+(h?sg*l:0),ay+(h?0:sg*l),false,true);return}
+   const q=this.pairs[k],o=this.P.isl[q.i===g.i?q.j:q.i],dist=Math.abs(h?o.x-a.x:o.y-a.y),l=Math.min(along,dist),frac=l/dist;
+   const cnt=this.b.get(k)||0,blocked=cnt===0&&(()=>{const oc=this.occ(k);return q.cells.some(ce=>oc.has(ce)&&oc.get(ce)!==q.h)})();
+   g.k=blocked?-1:k;g.frac=frac;const ok=frac>=.7&&!blocked;
+   const st=Math.floor(l/.5);if(st!==g.step){g.step=st;tone(300+st*45,.025,'triangle',.03);buzz(3)}
+   rope(ax,ay,ax+(h?sg*l:0),ay+(h?0:sg*l),ok,blocked);
+   if(ok){const oi=this.P.isl.indexOf(o),el=document.querySelector(`.hi[data-isl="${oi}"]`);if(el)el.classList.add('tgt')}};
+  stage.onpointerup=e=>{if(!g)return;const G0=g;g=null;if(solved){clearRope();return}
+   if(G0.moved){if(G0.k>=0&&G0.frac>=.7){clearRope();this.tap(G0.k)}else{const r=$('hrope');if(r){r.classList.add('back');setTimeout(clearRope,180)}tone(220,.05,'sine',.03)}return}
    if(G0.i>=0){const s0=this.sel;if(s0>=0&&s0!==G0.i){const k=this.pairs.findIndex(q=>(q.i===s0&&q.j===G0.i)||(q.j===s0&&q.i===G0.i));this.sel=-1;if(k>=0){this.tap(k);return}}
     this.sel=s0===G0.i?-1:G0.i;tone(700,.03,'triangle');this.draw();return}
    const t=G0.t.closest&&G0.t.closest('[data-p]');if(t)this.tap(+t.dataset.p)};
-  stage.onpointercancel=()=>g=null;
+  stage.onpointercancel=()=>{g=null;clearRope()};
   this.draw()},
  occ(skip){const o=new Map();this.pairs.forEach((p,k)=>{if(k!==skip&&this.b.get(k))p.cells.forEach(c=>o.set(c,p.h))});return o},
  tap(k){if(solved)return;const p=this.pairs[k],c=this.b.get(k)||0;
@@ -1307,7 +1466,7 @@ hashi:{name:'الجسور',en:'Hashiwokakero',short:'وصّل الجزر بجس�
     s+=`<g class="hb${k===this.last?' nw':''}"><line ${L} stroke="#00000040" stroke-width="${w+.05}" transform="translate(.02 .04)"/><line ${L} stroke="#5a3714" stroke-width="${w+.03}"/><line ${L} stroke="${cl}" stroke-width="${w-.02}" stroke-dasharray=".08 .025"/></g>`});
    s+=`<line x1="${C(a.x)}" y1="${C(a.y)}" x2="${C(b.x)}" y2="${C(b.y)}" class="hh" data-p="${k}"/>`});
   isl.forEach((a,i)=>{const st=(sum[i]===num[i]?'done':sum[i]>num[i]?'over':'')+(i===this.sel?' sel':'');
-   s+=`<g class="hi ${st}" style="transform-origin:${C(a.x)}px ${C(a.y)}px"><ellipse cx="${C(a.x)+.03}" cy="${C(a.y)+.07}" rx=".44" ry=".42" fill="#00000030"/><circle class="sd" cx="${C(a.x)}" cy="${C(a.y)}" r=".43"/><circle class="ld" cx="${C(a.x)}" cy="${C(a.y)-.02}" r=".32"/><text x="${C(a.x)}" y="${C(a.y)+.13}">${ar(num[i])}</text></g>`});
+   s+=`<g class="hi ${st}" data-isl="${i}" style="transform-origin:${C(a.x)}px ${C(a.y)}px"><ellipse cx="${C(a.x)+.03}" cy="${C(a.y)+.07}" rx=".44" ry=".42" fill="#00000030"/><circle class="sd" cx="${C(a.x)}" cy="${C(a.y)}" r=".43"/><circle class="ld" cx="${C(a.x)}" cy="${C(a.y)-.02}" r=".32"/><text x="${C(a.x)}" y="${C(a.y)+.13}">${ar(num[i])}</text></g>`});
   stage.innerHTML=s+'</svg></div>';
   if(won)win()}
 },
@@ -1508,7 +1667,7 @@ mirrors:{setup(d){const n=[5,6,7][d];let P;while(!(P=genMirror(n,d)));Object.ass
  hint(){const k=Object.keys(this.mir).find(k=>this.m[k]!==this.mir[k]);if(k==null)return false;this.turn(+k);return true},
  check(){return Object.keys(this.mir).filter(k=>this.m[k]!==this.mir[k]).map(k=>document.querySelector(`[data-m="${k}"]`))}},
 runes:{setup(d){const k=[4,5,6][d];Object.assign(this,{k,goal:[5,7,9][d],sp:[620,540,460][d],seq:[ri(k)],pos:0,lives:3,busy:true});clearTimeout(this.tm);
-  stage.innerHTML=`<div class="rn" id="rn"><div class="rc"><div class="cand" id="cand"></div><b id="rround"></b><span id="rstat"></span></div>${range(k).map(i=>`<button class="rs" data-r="${i}" style="--a:${i*360/k}deg;--h:${RH[i]}"><svg viewBox="0 0 40 40">${RUNE[i]}</svg></button>`).join('')}</div>`;
+  stage.innerHTML=`<div class="rn" id="rn"><div class="rcn"><div class="cand" id="cand"></div><b id="rround"></b><span id="rstat"></span></div>${range(k).map(i=>`<button class="rs" data-r="${i}" style="--a:${i*360/k}deg;--h:${RH[i]}"><svg viewBox="0 0 40 40">${RUNE[i]}</svg></button>`).join('')}</div>`;
   tools.innerHTML='';$('rn').onclick=e=>{const b=e.target.closest('[data-r]');if(b)this.press(+b.dataset.r)};this.upd();this.tm=setTimeout(()=>this.play(),700)},
  upd(){$('rround').textContent=u('round',ar(this.seq.length),ar(this.goal));$('cand').innerHTML=range(3).map(i=>`<i class="${i<this.lives?'':'off'}"></i>`).join('')},
  play(){this.busy=true;this.pos=0;$('rstat').textContent=u('watch');const sp=this.sp;this.seq.forEach((r,i)=>setTimeout(()=>{if(!solved&&cur==='runes')this.flash(r)},400+i*sp));
@@ -1594,20 +1753,22 @@ abjad:{setup(d){const w=pick(AW[d]),sum=[...w].reduce((a,c)=>a+ABJ[c],0);Object.
    else if(this.inp.length<5){this.inp+=k;tone(560,.03,'triangle')}$('ainp').textContent=this.inp?ar(this.inp):'—'}},
  hint(){const i=[...this.w].findIndex((_,i)=>!$('wv'+i).textContent);if(i<0)return false;$('wv'+i).textContent='= '+ar(ABJ[this.w[i]]);return true}},
 scales:{setup(d){const n=[9,27,12][d],W=[2,3,3][d],both=d===2;
-  Object.assign(this,{n,W,both,left:W,pos:Array(n).fill(0),cand:range(n).flatMap(c=>both?[[c,-1],[c,1]]:[[c,-1]]),hist:[],mode:0,tilt:0,pk:-1});
+  Object.assign(this,{n,W,both,left:W,pos:Array(n).fill(0),cand:range(n).flatMap(c=>both?[[c,-1],[c,1]]:[[c,-1]]),hist:[],mode:0,mm:0,mk:new Set(),tilt:0,pk:-1});
   stage.innerHTML=`<div class="sc2"><svg class="bal" viewBox="0 0 300 170" dir="ltr"><path d="M150 40v110" stroke="#8a6a3a" stroke-width="6"/><path d="M110 162h80l-10-14h-60z" fill="#5a4024"/><circle cx="150" cy="38" r="7" fill="#d8b46a"/>
    <g id="beam" class="beam"><rect x="40" y="34" width="220" height="7" rx="3.5" fill="#c9a25a"/><g id="panL"><path d="M50 40l-18 52M50 40l18 52" stroke="#8a6a3a" stroke-width="1.5"/><path d="M22 92h56q-4 14-28 14T22 92z" fill="#8a6a3a"/><g id="pcL"></g></g><g id="panR"><path d="M250 40l-18 52M250 40l18 52" stroke="#8a6a3a" stroke-width="1.5"/><path d="M222 92h56q-4 14-28 14t-28-14z" fill="#8a6a3a"/><g id="pcR"></g></g></g></svg>
-   <div class="sinfo" id="sinfo"></div><div class="coins" id="coins" dir="ltr">${range(n).map(i=>`<button class="coin" data-c="${i}">${ar(i+1)}</button>`).join('')}</div><div class="shist" id="shist"></div><div class="spick" id="spick" hidden></div></div>`;
-  tools.innerHTML=`<button class="btn solid" id="sweigh">${u('weigh')}</button><button class="btn" id="sclr">${u('clearPans')}</button><button class="btn" id="sacc">${u('accuse')}</button>`;
+   <div class="sinfo" id="sinfo"></div><div class="coins" id="coins" dir="ltr">${range(n).map(i=>`<button class="coin${metal(i)}" data-c="${i}" aria-label="${i+1}">${sigil(i)}</button>`).join('')}</div><div class="shist" id="shist"></div><div class="spick" id="spick" hidden></div></div>`;
+  tools.innerHTML=`<button class="btn solid" id="sweigh">${u('weigh')}</button><button class="btn" id="sclr">${u('clearPans')}</button><button class="btn" id="smark">✓ ${u('sMark')}</button><button class="btn" id="sacc">${u('accuse')}</button>`;
   $('coins').onclick=e=>{const b=e.target.closest('[data-c]');if(!b||solved)return;const c=+b.dataset.c;
-   if(this.mode){if(this.both){this.pk=c;$('spick').hidden=false;$('spick').innerHTML=`<b>${ar(c+1)}</b><button class="btn" data-s="-1">${u('lighter')}</button><button class="btn" data-s="1">${u('heavier')}</button>`;this.draw()}else this.accuse(c,-1);return}
+   if(this.mode){if(this.both){this.pk=c;$('spick').hidden=false;$('spick').innerHTML=`${mini(c)}<button class="btn" data-s="-1">${u('lighter')}</button><button class="btn" data-s="1">${u('heavier')}</button>`;this.draw()}else this.accuse(c,-1);return}
+   if(this.mm){this.mk.has(c)?this.mk.delete(c):this.mk.add(c);tone(this.mk.has(c)?760:420,.04,'triangle');buzz(5);this.draw();return}
    this.pos[c]=(this.pos[c]+1)%3;tone(600,.03,'triangle');this.draw()};
   $('spick').onclick=e=>{const b=e.target.closest('[data-s]');if(b)this.accuse(this.pk,+b.dataset.s)};
   $('sweigh').onclick=()=>this.weigh();$('sclr').onclick=()=>{this.pos.fill(0);this.draw()};
-  $('sacc').onclick=()=>{this.mode=1-this.mode;$('sacc').classList.toggle('on',!!this.mode);if(this.mode)toast(u('pickCoin'));else $('spick').hidden=true;this.draw()};
+  $('smark').onclick=()=>{this.mm=1-this.mm;if(this.mm){this.mode=0;$('sacc').classList.remove('on');$('spick').hidden=true;toast(u('sMarkOn'))}$('smark').classList.toggle('on',!!this.mm);this.draw()};
+  $('sacc').onclick=()=>{this.mode=1-this.mode;if(this.mode){this.mm=0;$('smark').classList.remove('on')}$('sacc').classList.toggle('on',!!this.mode);if(this.mode)toast(u('pickCoin'));else $('spick').hidden=true;this.draw()};
   this.draw()},
  draw(){const L=this.pos.filter(p=>p===1).length,R=this.pos.filter(p=>p===2).length;
-  document.querySelectorAll('.coin').forEach((b,i)=>{b.className='coin'+(this.pos[i]===1?' l':this.pos[i]===2?' r':'')+(this.mode?' acc':'')+(i===this.pk&&this.mode?' pk':'')});
+  document.querySelectorAll('.coin').forEach((b,i)=>{b.className='coin'+metal(i)+(this.mk.has(i)?' ok':'')+(this.pos[i]===1?' l':this.pos[i]===2?' r':'')+(this.mode?' acc':'')+(i===this.pk&&this.mode?' pk':'')});
   const pile=(k,x)=>range(Math.min(k,9)).map(j=>`<circle cx="${x-16+(j%5)*8}" cy="${86-(j/5|0)*7}" r="4" fill="url(#gold)" stroke="#6a4a10" stroke-width=".8"/>`).join('')+(k>9?`<text x="${x}" y="72" font-size="11" fill="#f3dca0" text-anchor="middle">${ar(k)}</text>`:'');
   $('pcL').innerHTML=pile(L,50);$('pcR').innerHTML=pile(R,250);$('sinfo').textContent=u('weighLeft',ar(this.left));
   $('sweigh').disabled=!(L&&L===R&&this.left>0)},
@@ -1616,15 +1777,17 @@ scales:{setup(d){const n=[9,27,12][d],W=[2,3,3][d],both=d===2;
   let best='B';for(const k of shuffle(['L','R','B']))if(oc[k].length>oc[best].length)best=k;this.cand=oc[best];this.left--;
   const tilt=best==='L'?-12:best==='R'?12:0;$('beam').style.transform=`rotate(${tilt}deg)`;$('panL').style.transform=`rotate(${-tilt}deg)`;$('panR').style.transform=`rotate(${-tilt}deg)`;
   tone(best==='B'?440:300,.25,'sine',.06);buzz(20);
-  const ls=[...L].map(i=>ar(i+1)).join(LANG==='ar'?'،':','),rs=[...R].map(i=>ar(i+1)).join(LANG==='ar'?'،':',');
-  this.hist.push(`<div><b>${ar(this.hist.length+1)}</b><span dir="ltr">[${ls}] ⚖ [${rs}]</span><em>${u(best==='L'?'resL':best==='R'?'resR':'resB')}</em></div>`);$('shist').innerHTML=this.hist.join('');
+  const ls=[...L].map(mini).join(''),rs=[...R].map(mini).join('');
+  this.hist.push(`<div><b>${ar(this.hist.length+1)}</b><span class="grp" dir="ltr">${ls}<span class="vs">⚖</span>${rs}</span><em>${u(best==='L'?'resL':best==='R'?'resR':'resB')}</em></div>`);$('shist').innerHTML=this.hist.join('');
   this.pos.fill(0);this.draw()},
  accuse(c,s){if(solved)return;const ok=this.cand.length===1&&this.cand[0][0]===c&&this.cand[0][1]===s;
   if(ok){document.querySelectorAll('.coin')[c].classList.add('fake');win();return}
   const real=this.cand.length?this.cand.find(x=>x[0]!==c)||this.cand[0]:null;solved=true;
   if(real)document.querySelectorAll('.coin')[real[0]].classList.add('fake');
   setTimeout(()=>lose(u('fakeWas'),this.cand.length>1?u('notSure'):u('wrongCoin')),600)},
- hint(){if(this.both){toast(t(TIP.scales));return true}const C=this.cand.map(x=>x[0]),k=Math.max(1,Math.round(C.length/3));if(C.length<2)return false;
+ hint(){const sus=new Set(this.cand.map(x=>x[0])),nw=range(this.n).filter(i=>!sus.has(i)&&!this.mk.has(i));
+  if(nw.length){nw.forEach(i=>this.mk.add(i));this.draw();nw.forEach(i=>{const e=document.querySelectorAll('.coin')[i];e.animate([{transform:'scale(1.25)'},{transform:'none'}],{duration:350})});toast(u('sealHint',ar(sus.size)));return 2}
+  if(this.both){toast(t(TIP.scales));return true}const C=this.cand.map(x=>x[0]),k=Math.max(1,Math.round(C.length/3));if(C.length<2)return false;
   const sh=shuffle(C.slice());this.pos.fill(0);sh.slice(0,k).forEach(i=>this.pos[i]=1);sh.slice(k,2*k).forEach(i=>this.pos[i]=2);this.draw();toast(u('splitHint'));return true}},
 binary:{setup(d){const b=[5,6,8][d];Object.assign(this,{b,d,r:0,on:Array(b).fill(0),tg:range(3).map(()=>Math.max(3,1+ri(2**b-1)))});
   stage.innerHTML=`<div class="bn"><div class="btarget"><small>${u('target')}</small><b id="btg"></b></div><div class="lamps" id="lamps" dir="ltr">${range(b).map(i=>`<button class="lamp2" data-i="${i}"><span></span><i>${d===0?ar(2**(b-1-i)):''}</i></button>`).join('')}</div><div class="bnow" id="bnow"></div><div class="bdots" id="bdots"></div></div>`;
@@ -1658,7 +1821,13 @@ Object.assign(G.queens,{hint(){const{n,q}=this.P,r=firstOf(range(n).filter(r=>th
 Object.assign(G.sudoku,{hint(){const c=range(81).filter(i=>!this.giv[i]&&this.a[i]!==this.sol[i]),i=c.includes(this.sel)?this.sel:firstOf(c);if(i==null)return false;
   const nm=this.notes;this.notes=false;this.sel=i;if(this.a[i])this.a[i]=0;this.put(this.sol[i]);this.notes=nm;return true},
  check(){const els=document.querySelectorAll('.sc');return range(81).filter(i=>this.a[i]&&!this.giv[i]&&this.a[i]!==this.sol[i]).map(i=>els[i])}});
-Object.assign(G.takuzu,{hint(){const{g,sol}=this.P,i=firstOf(range(sol.length).filter(i=>g[i]<0&&this.st[i]!==sol[i]));if(i==null)return false;this.st[i]=sol[i];this.draw();return true},
+Object.assign(G.takuzu,{
+ rec(){this.hist.push(this.st.slice());if(this.hist.length>400)this.hist.shift();this.fut=[]},
+ step(dir){if(solved)return;const from=dir<0?this.hist:this.fut,to=dir<0?this.fut:this.hist;if(!from.length)return;
+  const prev=this.st;to.push(prev.slice());this.st=from.pop();
+  const els=document.querySelectorAll('.tc');this.st.forEach((v,i)=>{if(v!==prev[i]&&els[i]){els[i].classList.remove('urf');void els[i].offsetWidth;els[i].classList.add('urf')}});
+  tone(dir<0?440:560,.06,'triangle',.04);tone(dir<0?330:700,.06,'triangle',.03,.05);buzz(6);this.draw()},
+ hint(){const{g,sol}=this.P,i=firstOf(range(sol.length).filter(i=>g[i]<0&&this.st[i]!==sol[i]));if(i==null)return false;this.rec();this.st[i]=sol[i];this.draw();return true},
  check(){const{sol}=this.P,els=document.querySelectorAll('.tc');return range(sol.length).filter(i=>this.st[i]>=0&&this.st[i]!==sol[i]).map(i=>els[i])}});
 Object.assign(G.nono,{hint(){const{s}=this.P,c=range(s.length).filter(i=>s[i]&&this.st[i]!==1),w=range(s.length).filter(i=>!s[i]&&this.st[i]===1),i=firstOf(w.length?w:c);if(i==null)return false;
   this.st[i]=s[i]?1:2;this.draw();return true},
@@ -1742,8 +1911,33 @@ const ISL=[
 const PAR={morse:[60,90,140],abjad:[45,75,120],scales:[60,100,160],binary:[40,70,110],water:[40,80,150],flow:[30,80,180],zip:[30,70,150],rush:[30,70,150],queens:[40,100,200],sudoku:[200,420,700],takuzu:[45,130,300],nono:[45,130,260],hashi:[60,150,300],mirrors:[40,90,180],runes:[30,50,75],cipher:[30,50,80],code:[120,180,240]};
 const LV=[];ISL.forEach((I,k)=>{const all=[...I.L,I.boss];all.forEach(([g,d],j)=>LV.push({k,j,g,d,boss:j===8,t:I.timed&&g!=='case'?Math.round(PAR[g][d]*(j===8?2:2.4)):0}))});
 const COST=[40,70,110];
-S.p=S.p||{lv:0,st:{},coins:0,bt:{},intro:false,seen:{},day:'',streak:0,end:false};S.p.pw=S.p.pw||[];
-let saga=null,screen='map',limit=0,usedHint=false,charges={},freezeUntil=0,lastTick=0,justBoss=null;
+S.p=S.p||{lv:0,st:{},coins:0,bt:{},intro:false,seen:{},day:'',streak:0,end:false};S.p.pw=S.p.pw||[];if(S.p.tears==null){S.p.tears=0;for(let k=0;k<6;k++)if(S.p.lv>k*9+8)S.p.tears++}
+let hintCost=25;let saga=null,screen='map',limit=0,usedHint=false,charges={},freezeUntil=0,lastTick=0,justBoss=null;
+const UNDO='<svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12h9a6 6 0 0 1 0 12h-2" transform="translate(0 -5)" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+const REDO='<svg viewBox="0 0 24 24"><path d="m15 7 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 12h-9a6 6 0 0 0 0 12h2" transform="translate(0 -5)" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+const TEAR='<svg viewBox="0 0 24 24"><path d="M12 2.5C9 7.5 5.5 11 5.5 15a6.5 6.5 0 0 0 13 0c0-4-3.5-7.5-6.5-12.5z" fill="url(#tearg)" stroke="#2a1660" stroke-width="1.2"/><path d="M9 14.5q.3-2.6 2.2-4.6" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.4" stroke-linecap="round"/></svg>';
+const VESP=`<svg class="vp2" viewBox="0 0 100 100"><ellipse cx="50" cy="95" rx="28" ry="4" fill="#0007"/>
+<path d="M50 44q-24 6-26 30l-4 20h60l-4-20q-2-24-26-30z" fill="#2a1a4a"/><path d="M50 44q-24 6-26 30l-2 12q8-30 28-42z" fill="#3c2768"/>
+<path d="M34 92l6-30M66 92l-6-30" stroke="#1a0f30" stroke-width="2"/>
+<path d="M36 50q14 4 28 0l-2 10q-12 4-24 0z" fill="#1a1030"/>
+<path d="M40 52q10 30 10 34q0-4 10-34q-10 6-20 0z" fill="#cfc8dc"/><path d="M44 56q6 18 6 26q0-8 6-26" fill="none" stroke="#9e96b0" stroke-width="1"/>
+<ellipse cx="44" cy="47" rx="2.6" ry="1.8" fill="#c9a8ff"/><ellipse cx="56" cy="47" rx="2.6" ry="1.8" fill="#c9a8ff"/><ellipse cx="44" cy="47" rx="5" ry="3.5" fill="#a07aff" opacity=".25"/><ellipse cx="56" cy="47" rx="5" ry="3.5" fill="#a07aff" opacity=".25"/>
+<path d="M24 46q26-8 52 0q-6 4-26 4t-26-4z" fill="#22143e"/>
+<path d="M33 44Q44 26 52 4q3 10 12 14q-6 2-8 8l8 18z" fill="#2e1d52"/><path d="M52 4q3 10 12 14" fill="none" stroke="#5a3d96" stroke-width="1.5"/>
+<path d="M36 40q14-4 28 0" stroke="#8a6ad8" stroke-width="2.2" fill="none"/>
+<circle cx="47" cy="30" r="1.2" fill="#e8dcff"/><circle cx="53" cy="20" r="1" fill="#e8dcff"/><path d="M41 37a3 3 0 1 0 3-4a2.3 2.3 0 1 1-3 4z" fill="#e8dcff"/>
+<path d="M71 58q-6 9-6 13a6 6 0 0 0 12 0q0-4-6-13z" fill="url(#tearg)" stroke="#2a1660" stroke-width="1"/><circle cx="71" cy="70" r="11" fill="#a98bff" opacity=".18"/>
+<path d="M62 74q4-2 6 1" stroke="#cfc8dc" stroke-width="3" stroke-linecap="round" fill="none"/></svg>`;
+const SIG=['<circle cx="12" cy="11" r="4"/><path d="M7.5 3.5q4.5 4.5 9 0M12 15v6M9 18h6"/>',
+ '<path d="M12 3l6 9H6z M12 12v9M8.5 17h7"/>',
+ '<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15"/>',
+ '<path d="M12 4l8 15H4z"/>',
+ '<path d="M4 5h16l-8 15z"/>',
+ '<path d="M12 4l8 15H4zM6.8 13.5h10.4"/>',
+ '<path d="M4 5h16l-8 15zM6.8 10.5h10.4"/>',
+ '<path d="M7 6h7M10.5 3v12q0-4 4-4t2 6q-2 3 0 5"/>',
+ '<circle cx="12" cy="8.5" r="5"/><path d="M12 13.5V22M8.5 18h7"/>'];
+const sigil=i=>`<svg viewBox="0 0 24 24">${SIG[i%9]}</svg>`,metal=i=>' m'+(i/9|0),mini=i=>`<i class="mc${metal(i)}">${sigil(i)}</i>`;
 const COIN='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="url(#gold)" stroke="#8a5300" stroke-width="1.4"/><circle cx="12" cy="12" r="6.5" fill="none" stroke="#8a5300" stroke-width="1.2" opacity=".6"/></svg>';
 const STAR='<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z" fill="url(#gold)" stroke="#8a5300" stroke-width="1.2" stroke-linejoin="round"/></svg>';
 const BOAT='<svg viewBox="0 0 60 60"><ellipse cx="30" cy="50" rx="22" ry="3" fill="#0006"/><path d="M8 37h44l-7 12H15z" fill="#4a2e16"/><path d="M8 37h44l-2 4H10z" fill="#7a4e26"/><path d="M30 6v30" stroke="#2a1a0a" stroke-width="2.6"/><path d="M31.5 9l15 24h-15z" fill="#d8ccb0"/><path d="M28.5 13L17 33h11.5z" fill="#b8a888"/><circle cx="44" cy="34" r="3" fill="#ffd34d"/><circle cx="44" cy="34" r="8" fill="#ffd34d" opacity=".25"/></svg>';
@@ -1788,12 +1982,18 @@ function renderMap(){const p=S.p;let h='';
     ${open?'':`<div class="fogc"><div><svg viewBox="0 0 120 60" width="120"><path d="M20 50a14 14 0 0 1 2-28 20 20 0 0 1 38-6 16 16 0 0 1 30 8 13 13 0 0 1 10 26z" fill="#c9d0dc"/></svg><b>${t(T.n)}</b><p>${u('fogTitle')}<br>${u('fogMsg')}</p></div></div>`}
    </section>`});
   if(S.p.end)h+=`<section class="isle fin"><div class="ih"><h2>${u('finTitle')}</h2><p>${u('finMsg')}</p></div></section>`;
-  $('mapin').innerHTML=h;hud();refreshBookBtn()}
-function show(sc){screen=sc;for(const id of['map','hub','play'])$(id).hidden=id!==sc;$('home').hidden=sc==='map';$('clock').hidden=sc!=='play';$('free').hidden=sc!=='map';
+  $('mapin').innerHTML=h;hud();refreshBookBtn();shopBtn()}
+function show(sc){screen=sc;for(const id of['map','hub','play'])$(id).hidden=id!==sc;$('home').hidden=sc==='map';$('shopb').hidden=sc!=='map';$('clock').hidden=sc!=='play';$('free').hidden=sc!=='map';
   document.body.dataset.g=sc==='play'?cur:sc;enter($(sc));if(sc!=='play'){clearInterval(timer);saga=null;$('play').classList.remove('frozen')}}
 function toMap(){show('map');renderMap();setTimeout(()=>{const c=document.querySelector('.nd.cur');if(c)c.scrollIntoView({block:'center',behavior:'smooth'})},60);maybeArrive()}
 function powerBar(){const pw=S.p.pw.filter(k=>k!=='forge'),bar=$('powers');if(saga===null||!S.p.pw.length){bar.hidden=true;return}
   bar.hidden=false;bar.innerHTML=pw.map(k=>`<button class="pwb" data-p="${k}" ${charges[k]>0?'':'disabled'} title="${t(PW[k].d)}">${PWI[k]}<span>${t(PW[k].n)}</span><b>${ar(charges[k])}</b></button>`).join('')+(S.p.pw.includes('forge')?`<span class="pwf" title="${t(PW.forge.d)}">${PWI.forge}×${ar(2)}</span>`:'')}
+function hintBtn(){const b=$('hintb'),ok=!!(G[cur]&&G[cur].hint);b.hidden=!ok||solved&&false;if(!ok)return;
+  b.innerHTML=`<svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>${u('buyHint')}<span>${COIN}${ar(hintCost)}</span>`;
+  b.classList.toggle('poor',S.p.coins<hintCost)}
+function buyHint(){if(solved)return;if(S.p.coins<hintCost){toast(u('needGold',ar(hintCost-S.p.coins)));const b=$('hintb');b.classList.remove('nope');void b.offsetWidth;b.classList.add('nope');return}
+  const ok=G[cur].hint();if(ok===false)return;S.p.coins-=hintCost;usedHint=true;hintCost+=15;save();setCoins(S.p.coins,true);tone(880,.12,'sine',.05);tone(1320,.15,'sine',.04,.08);buzz(12);
+  if(ok!==2)toast(saga!==null?u('hintUsed'):u('hintFree'));hintBtn()}
 function usePower(k){if(solved||!(charges[k]>0)){toast(u('noCharge'));return}const g=G[cur];let ok=false;
   if(k==='hint'){ok=g.hint?g.hint()!==false:false;if(ok)usedHint=true}
   else if(k==='check'){const els=g.check?g.check():null;if(els){ok=true;if(!els.length)toast(u('noMistakes'));els.forEach(e=>{if(!e)return;e.classList.remove('wrongf');void e.getBoundingClientRect();e.classList.add('wrongf');setTimeout(()=>e.classList.remove('wrongf'),1800)})}}
@@ -1804,18 +2004,28 @@ function usePower(k){if(solved||!(charges[k]>0)){toast(u('noCharge'));return}con
 function openSaga(id){const L=LV[id];saga=id;limit=L.t;cur=L.g;diff=L.d;show('play');saga=id;$('seg').hidden=true;
   $('pname').textContent=L.boss?vName(L.k):ISLN(L.k)+' · '+ar(L.j+1);$('rules').textContent=G[L.g].rules;$('rules').parentElement.open=!S.p.seen['r'+L.g];S.p.seen['r'+L.g]=1;save();
   $('newp').textContent=u('restart');
-  const tip=L.boss?t(WICK_BOSS):(L.g!=='case'&&TIP[L.g]&&Math.random()<.65?t(TIP[L.g]):pick(t(WICK_TIPS)));
+  const tip=L.boss?t(WICK_BOSS):(L.g!=='case'&&TIP[L.g]&&(L.g==='scales'||Math.random()<.65)?t(TIP[L.g]):pick(t(WICK_TIPS)));
   $('guide').innerHTML=`<span class="gp">${WICK}</span><div class="gb"><b>${t(NM.wick)}</b>${tip}</div>`;$('guide').hidden=false;$('guide').classList.remove('min');$('guide').onclick=()=>$('guide').classList.toggle('min');
   scrollTo(0,0);fresh()}
-function open(k){saga=null;limit=0;$('guide').hidden=true;cur=k;diff=S.diff[k]??0;show('play');$('seg').hidden=false;$('newp').textContent=u('newPuzzle');
+function open(k){saga=null;limit=0;$('guide').hidden=true;pendingSkip=false;cur=k;diff=S.diff[k]??0;show('play');$('seg').hidden=false;$('newp').textContent=u('newPuzzle');
   $('pname').textContent=G[k].name;$('rules').textContent=G[k].rules;$('rules').parentElement.open=false;scrollTo(0,0);fresh()}
+/* keep the whole board + its buttons on screen: fold Wick's bubble if needed, then scroll */
+function fitStage(){const tok=fitTok=(fitTok||0)+1;setTimeout(()=>{if(screen!=='play'||tok!==fitTok)return;const top=()=>$('stage').getBoundingClientRect().top,bot=()=>Math.max($('stage').getBoundingClientRect().bottom,$('tools').getBoundingClientRect().bottom),hd=72;
+  if(bot()-top()>innerHeight-hd||bot()<=innerHeight)return;
+  const g=$('guide'),y0=scrollY,open=!g.hidden&&!g.classList.contains('min');
+  const go=()=>{if(screen!=='play'||tok!==fitTok||Math.abs(scrollY-y0)>4)return;const b=bot();if(b>innerHeight-8)scrollBy({top:Math.min(b-innerHeight+16,top()-hd),behavior:'smooth'})};
+  if(!open)return go();
+  // let the player read Wick's note first, then fold it and bring the board up
+  setTimeout(()=>{if(screen!=='play'||tok!==fitTok||Math.abs(scrollY-y0)>4)return;g.classList.add('folding');
+    setTimeout(()=>{g.classList.remove('folding');g.classList.add('min');requestAnimationFrame(go)},320)},3200)},150)}
+let fitTok=0;
 function fresh(){solved=true;$('done').hidden=true;clearInterval(timer);stage.onpointerdown=stage.onpointermove=stage.onpointerup=stage.onpointercancel=null;
   if(G.runes.tm)clearTimeout(G.runes.tm);
   document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',+b.dataset.d===diff));
   stage.innerHTML=`<div class="loading">${u('loading')}</div>`;tools.innerHTML='';$('clock').textContent=fmt(0);
-  usedHint=false;freezeUntil=0;$('play').classList.remove('frozen');const base=S.p.pw.includes('forge')?2:1;charges={};S.p.pw.forEach(k=>charges[k]=base);powerBar();
+  usedHint=false;hintCost=25;freezeUntil=0;$('play').classList.remove('frozen');const base=S.p.pw.includes('forge')?2:1;charges={};S.p.pw.forEach(k=>charges[k]=base);powerBar();
   $('melt').hidden=!limit;$('melti').style.width='100%';$('melt').classList.remove('low');$('meltt').textContent=limit?u('melt',fmt(limit)):'';
-  setTimeout(()=>{solved=false;G[cur].setup(diff);enter(stage);t0=Date.now();lastTick=t0;
+  stage.classList.remove('veiled');vesBtn();setTimeout(()=>{solved=false;G[cur].setup(diff);enter(stage);hintBtn();fitStage();t0=Date.now();lastTick=t0;if(pendingSkip){pendingSkip=false;setTimeout(doSkip,250)}
     timer=setInterval(()=>{if(solved)return;const now=Date.now();if(now<freezeUntil)t0+=now-lastTick;lastTick=now;const e=(now-t0)/1000;$('clock').textContent=fmt(e|0);
       if(limit){const r=Math.max(0,1-e/limit);$('melti').style.width=r*100+'%';$('melt').classList.toggle('low',r<.25);$('meltt').textContent=u('melt',fmt(Math.ceil(limit-e)));
         if(e>=limit){tone(120,.4,'sawtooth',.06);buzz([60,40,60]);lose(u('melted'),u('meltedMsg'))}}},250)},30)}
@@ -1827,17 +2037,17 @@ function win(msg){if(solved)return;solved=true;clearInterval(timer);[523,659,784
   setTimeout(()=>{$('dk').textContent=u('solved')+' · '+DN[diff];$('dtime').textContent=fmt(s);
    $('dmsg').textContent=timed?(msg?msg+'. ':'')+(rec?u('newRecord'):u('bestTime')+fmt(b[diff])):msg;$('dextra').innerHTML='';
    $('dnew').textContent=u('newPuzzle');$('dclose').textContent=u('see');$('done').hidden=false},500)}
-function sagaWin(s){const id=saga,L=LV[id],p=S.p,st=starsFor(L,s),prev=p.st[id]||0,first=p.lv===id;
+function sagaWin(s,skip){const id=saga,L=LV[id],p=S.p,st=skip?1:starsFor(L,s),prev=p.st[id]||0,first=p.lv===id;
   p.st[id]=Math.max(prev,st);if(first)p.lv=id+1;
-  let coins=first?10+st*5+(L.boss?40:0):Math.max(2,(st-prev)*6);const lucky=Math.random()<.18;if(lucky)coins*=2;p.coins+=coins;
-  const chest=first&&(L.j===2||L.j===5);justBoss=null;
+  let coins=skip?0:first?10+st*5+(L.boss?40:0):Math.max(2,(st-prev)*6);const lucky=!skip&&Math.random()<.18;if(lucky)coins*=2;p.coins+=coins;
+  const chest=!skip&&first&&(L.j===2||L.j===5);justBoss=null;const gotTear=!skip&&L.boss&&first;if(gotTear)p.tears++;
   if(L.boss&&first){justBoss=L.k;const pw=VILT[L.k].pw;if(pw&&!p.pw.includes(pw))p.pw.push(pw);if(L.k===ISL.length-1)p.end=true}save();
   const left=8-L.j;
   const note=L.boss?(L.k<ISL.length-1?u('pathOpen',ISLN(L.k+1)):u('lastBoss')):left===1?u('nextIsBoss'):u('leftToBoss',ar(left));
-  setTimeout(()=>{$('dk').textContent=L.boss?u('bossDown',vName(L.k)):u('winT')[st];
+  setTimeout(()=>{$('dk').textContent=L.boss?u('bossDown',vName(L.k)):skip?u('skipT'):u('winT')[st];
    $('dtime').innerHTML=`<span class="stars3">${range(3).map(q=>`<b class="${q<st?'on':''}" style="animation-delay:${.25+q*.22}s">${STAR}</b>`).join('')}</span>`;
-   $('dmsg').textContent=u('time')+fmt(s);
-   $('dextra').innerHTML=`<div class="gcheer">${WICK}<span>${LANG==="ar"?"«":"“"}${pick(t(WICK_CHEER))}${LANG==="ar"?"»":"”"}</span></div><div class="gain${lucky?' lucky':''}">${COIN}<b>+${ar(coins)}</b>${lucky?`<span>${u('lucky')}</span>`:''}</div>`+
+   $('dmsg').textContent=skip?u('skipMsg'):u('time')+fmt(s);
+   $('dextra').innerHTML=(skip?`<div class="gcheer">${VESP}<span>${LANG==="ar"?"«":"“"}${pick(u('vQuotes'))}${LANG==="ar"?"»":"”"}</span></div>`:`<div class="gcheer">${WICK}<span>${LANG==="ar"?"«":"“"}${pick(t(WICK_CHEER))}${LANG==="ar"?"»":"”"}</span></div><div class="gain${lucky?' lucky':''}">${COIN}<b>+${ar(coins)}</b>${lucky?`<span>${u('lucky')}</span>`:''}</div>`)+(gotTear?`<div class="gain tg">${TEAR}<b>+${ar(1)}</b><span>${u('tearN')}</span></div><p class="note">${u('gotTear')}</p>`:'')+
     (chest?`<button class="chest" id="chest">${CHEST}<span>${u('chest')}</span></button>`:'')+`<p class="note">${note}</p>`;
    [0,1,2].forEach(q=>{if(q<st)setTimeout(()=>tone(700+q*180,.15,'triangle',.06),250+q*220)});setCoins(p.coins,true);
    const c=$('chest');if(c)c.onclick=()=>{if(c.classList.contains('open'))return;c.classList.add('open');const r=Math.random(),g=r<.06?150:r<.3?60+ri(30):20+ri(25);
@@ -1886,6 +2096,7 @@ $('mapin').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(
    S.p.coins-=COST[j];S.p.bt[key]=1;save();tone(523,.12);tone(784,.16,'sine',.05,.1);buzz(20);renderMap();const nb=document.querySelector(`[data-b="${key}"]`);nb&&nb.classList.add('built');confetti();
    if([0,1,2].every(q=>S.p.bt[k+'-'+q]))setTimeout(()=>toast(u('rebuilt',ISLN(k))),600);return}
   const n=e.target.closest('[data-l]');if(n){const id=+n.dataset.l;if(id>S.p.lv){tone(200,.08);toast(u('solvePrev'));return}tone(520,.05,'triangle');startLevel(id)}});
+$('hintb').onclick=buyHint;
 $('powers').onclick=e=>{const b=e.target.closest('[data-p]');if(b)usePower(b.dataset.p)};
 $('list').onclick=e=>{const b=e.target.closest('[data-g]');if(b)open(b.dataset.g)};
 $('home').onclick=()=>{$('done').hidden=true;if(screen==='play'&&saga===null){show('hub');hub()}else toMap()};
@@ -1915,6 +2126,35 @@ function openBook(){const pg=bookPages(),[a,b]=bookCount();
    const bt=e.target.closest('[data-p]');if(!bt)return;const x=pg[+bt.dataset.p];if(!x.ok){toast(x.why);return}
    $('bookin').innerHTML=`<div class="bread">${x.v!=null?`<div class="bvbig">${VP[x.v]}</div>`:''}<h3>${x.t}</h3>${ar(x.b).split('\n\n').map(q=>`<p>${q}</p>`).join('')}</div><button class="btn" id="bback">${u('back2')}</button>`;enter($('bookin'));tone(440,.1,'sine',.04)}}
 function refreshBookBtn(){const[a,b]=bookCount();$('bookb').innerHTML=`<svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 4h6a3 3 0 0 1 2 1 3 3 0 0 1 2-1h6v15h-6a3 3 0 0 0-2 1 3 3 0 0 0-2-1H4z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 5v15" stroke="currentColor" stroke-width="1.5"/></svg>${u('book')} <small>${u('pagesN',ar(a),ar(b))}</small>`}
+
+/* ---------- Vesper's stall ---------- */
+let pendingSkip=false,vSure=false;
+function skipPrice(id){const L=LV[id];return L.boss?3:L.j<4?1:2}
+function vesBtn(){const b=$('vesb');b.hidden=saga===null;if(b.hidden)return;b.innerHTML=VESP+`<b>${TEAR}${ar(S.p.tears)}</b>`;b.classList.toggle('glow',S.p.tears>=skipPrice(saga)&&S.p.lv===saga)}
+function shopBtn(){$('shopb').setAttribute('aria-label',u('vShop'));$('shopb').innerHTML=VESP+`<span>${u('vShop')}</span><i>${TEAR}${ar(S.p.tears)}</i>`}
+function openShop(){vSure=false;const p=S.p,inPlay=screen==='play'&&saga!==null,id=inPlay?saga:p.lv,L=LV[id];
+  const price=L?skipPrice(id):0,lbl=L?(L.boss?vName(L.k):ISLN(L.k)+' · '+ar(L.j+1)):'';
+  let item='';
+  if(!L)item=`<p class="vnote">${u('vDone')}</p>`;
+  else if(inPlay&&p.lv!==saga)item=`<p class="vnote">${u('vReplay')}</p>`;
+  else{const can=p.tears>=price&&!(inPlay&&solved);
+    item=`<div class="vitem"><h4>${inPlay?u('vSkipH'):u('vSkipMapH',lbl)}</h4><p>${L.boss?u('vBossP'):u('vSkipP')}</p>
+      <button class="vbuy" id="vbuy" ${can?'':'disabled'}>${can?u('vBuy')+' · ':''}${TEAR}${ar(price)}${can?'':' — '+u('vPoor',ar(price-p.tears))}</button></div>`}
+  const pr=u('vPrices');
+  $('vpanel').innerHTML=`<div class="vbig">${VESP}</div><h3>${u('vName')}</h3><p class="vt">${u('vTitle')}</p>
+    <p class="vq">${LANG==='ar'?'«':'“'}${pick(u('vQuotes'))}${LANG==='ar'?'»':'”'}</p>
+    <div class="vbal">${TEAR}<span>${ar(p.tears)}</span><small style="font-size:12px;opacity:.7;font-weight:700">${u('tears')}</small></div>
+    ${item}<div class="vprices">${[1,2,3].map((c,i)=>`<span>${pr[i]} · ${TEAR}${ar(c)}</span>`).join('')}</div>
+    <p class="vnote">${p.tears?u('vEarn'):u('vNone')}</p><button class="link" id="vclose">${u('vClose')}</button>`;
+  $('shop').hidden=false;tone(392,.18,'sine',.04);tone(587,.22,'sine',.03,.1);
+  $('vclose').onclick=()=>$('shop').hidden=true;
+  const vb=$('vbuy');if(vb)vb.onclick=()=>{if(!vSure){vSure=true;vb.classList.add('sure');vb.innerHTML=u('vSure')+' · '+TEAR+ar(price);buzz(8);return}
+    $('shop').hidden=true;if(inPlay)doSkip();else{pendingSkip=true;startLevel(id)}}}
+function doSkip(){if(saga===null||solved||S.p.lv!==saga)return;const price=skipPrice(saga);if(S.p.tears<price)return;
+  S.p.tears-=price;save();solved=true;clearInterval(timer);stage.classList.add('veiled');
+  [330,262,196].forEach((f,i)=>tone(f,.35,'sine',.05,i*.14));buzz([20,40,20]);
+  const s=(Date.now()-t0)/1000|0;setTimeout(()=>{stage.classList.remove('veiled');sagaWin(s,true)},900)}
+$('vesb').onclick=openShop;$('shopb').onclick=openShop;$('shop').onclick=e=>{if(e.target===$('shop'))$('shop').hidden=true};
 $('bookb').onclick=openBook;$('book').onclick=e=>{if(e.target===$('book'))$('book').hidden=true};
 
 /* static texts */
@@ -1926,8 +2166,18 @@ document.querySelectorAll('#seg button').forEach((b,i)=>b.textContent=DN[i]);doc
 $('coinp').insertAdjacentHTML('afterbegin',COIN);$('starp').insertAdjacentHTML('afterbegin',STAR);
 toMap();
 const after=()=>{if(!daily())maybeArrive()};
-if(!S.p.intro)tellStory(INTRO.map((x,i)=>({x:t(x),a:[0,1,2,3][i],g:i===3?1:null})),()=>{S.p.intro=true;save();after()});else after();
+const startFlow=()=>{if(!S.p.intro)tellStory(INTRO.map((x,i)=>({x:t(x),a:[0,1,2,3][i],g:i===3?1:null})),()=>{S.p.intro=true;save();after()});else after()};
+function sendName(n){const go=()=>{try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'player/'+n,title:n+' ('+LANG+')',event:true});return true}}catch(_){}return false};
+  if(!go()){let k=0;const iv=setInterval(()=>{if(go()||++k>40)clearInterval(iv)},500)}}
+if(!S.nameAsked){$('nt').textContent=u('nameT');$('nin').placeholder=u('namePh');$('nnote').textContent=u('nameNote');$('ngo').textContent=u('nameGo');$('nskip').textContent=u('nameSkip');
+  document.querySelectorAll('#namev [data-lang]').forEach(b=>{b.classList.toggle('on',b.dataset.lang===LANG);b.onclick=()=>{S.lang=b.dataset.lang;save();location.reload()}});
+  $('namev').hidden=false;setTimeout(()=>$('nin').focus(),300);
+  const done=n=>{S.nameAsked=true;if(n){S.name=n;sendName(n)}save();$('namev').hidden=true;if(n)toast(u('hello',n));startFlow()};
+  $('ngo').onclick=()=>{const n=$('nin').value.trim().replace(/\s+/g,' ').slice(0,24);if(!n){$('nin').focus();return}done(n)};
+  $('nin').onkeydown=e=>{if(e.key==='Enter')$('ngo').click()};$('nskip').onclick=()=>done('')}
+else startFlow();
 
 }</script>
+<script data-goatcounter="https://mistboud.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
